@@ -285,6 +285,14 @@ function renderPage({
   </dialog>
 
   <main id="main-content">
+    <div class="top-theme-bar no-print">
+      <div class="container top-theme-bar-inner">
+        <button type="button" class="theme-toggle theme-toggle-compact" data-theme-toggle>
+          <span class="theme-opt theme-opt-light">${ICONS.sun}<span>Light mode</span><span class="sr-only"> — switch to light theme</span></span>
+          <span class="theme-opt theme-opt-dark">${ICONS.moon}<span>Dark mode</span><span class="sr-only"> — switch to dark theme</span></span>
+        </button>
+      </div>
+    </div>
 ${body}
   </main>
 
@@ -993,9 +1001,8 @@ const pages = [
             src="https://docs.google.com/forms/d/e/1FAIpQLSc5PHCJdDhtSdrq-aVqYtOxm1znHV8OebNiUJCtee30koPVSA/viewform?embedded=true"
             title="CR-Darkroom Launch Notification Sign-Up Form"
             loading="lazy"
-            width="678"
             height="720"
-            style="min-height:680px;"
+            style="width:100%;max-width:100%;min-height:680px;"
           >Loading waitlist form&hellip;</iframe>
         </div>
 
@@ -2021,8 +2028,8 @@ const pages = [
             src="https://docs.google.com/forms/d/e/1FAIpQLSdpgTdtGMyo07Xbo8ihdhdy6CC-PtbKyWURvm91pMPmdSPOgw/viewform?embedded=true"
             title="HG-Tech Commission Inquiry Form"
             loading="lazy"
-            width="678"
             height="1080"
+            style="width:100%;max-width:100%;"
           >Loading commission inquiry form&hellip;</iframe>
         </div>
 
