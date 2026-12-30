@@ -380,7 +380,7 @@ const pages = [
       <div class="container hero-inner">
         <div class="hero-centered">
           <div class="eyebrow"><span class="dot"></span> Independent Software Developer</div>
-          <h1>Useful Apps, <span class="text-gradient">Made Simple</span></h1>
+          <h1>Good Ideas Into <span class="text-gradient">Useful Software</span></h1>
           <p class="hero-lead">
             I'm an independent developer building practical, offline apps—including music and mastering tools, NDT study and reference utilities, audio plug-ins, and indie games. No subscriptions, no accounts, and no extra clutter.
           </p>
