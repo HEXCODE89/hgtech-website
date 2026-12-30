@@ -893,7 +893,7 @@ const pages = [
               For informational, educational, and preliminary reference use only — always verify all findings independently with qualified, certified NDT personnel.
             </p>
             <div class="btn-group hero-actions">
-              <a class="btn btn-primary btn-lg" href="mailto:hgtech.information@gmail.com?subject=CR-Darkroom%20Windows%20Launch%20Updates">Get Launch Updates</a>
+              <a class="btn btn-primary btn-lg" href="#launch-waitlist">Notify Me on Launch ${ICONS.arrow}</a>
               <a class="btn btn-secondary btn-lg" href="../radref-rt/">Also See RadRef RT</a>
             </div>
           </div>
@@ -980,16 +980,28 @@ const pages = [
       </div>
     </section>
 
-    <section class="section section-tight">
-      <div class="container">
-        <div class="cta-panel">
-          <div class="eyebrow eyebrow-amber"><span class="dot"></span> Microsoft Store Release</div>
-          <h2>Coming Soon to Windows 10 &amp; 11</h2>
-          <p>The direct Microsoft Store download link will be added right here as soon as CR-Darkroom goes live.</p>
-          <div class="btn-group">
-            <a class="btn btn-primary" href="mailto:hgtech.information@gmail.com?subject=CR-Darkroom%20Windows%20Launch%20Updates">Email for Launch Updates</a>
-            <a class="btn btn-secondary" href="../">Back to NDT Tools</a>
-          </div>
+    <section id="launch-waitlist" class="section">
+      <div class="container-narrow">
+        <div class="section-header centered">
+          <div class="eyebrow eyebrow-amber"><span class="dot"></span> Microsoft Store Launch Waitlist</div>
+          <h2>Get Notified When CR-Darkroom Launches</h2>
+          <p>Leave your name and email below to receive a one-time notification from <strong>hgtech.information@gmail.com</strong> as soon as CR-Darkroom goes live on the Microsoft Store for Windows 10 &amp; 11.</p>
+        </div>
+
+        <div class="embed-frame">
+          <iframe
+            src="https://docs.google.com/forms/d/e/1FAIpQLSc5PHCJdDhtSdrq-aVqYtOxm1znHV8OebNiUJCtee30koPVSA/viewform?embedded=true"
+            title="CR-Darkroom Launch Notification Sign-Up Form"
+            loading="lazy"
+            width="678"
+            height="720"
+            style="min-height:680px;"
+          >Loading waitlist form&hellip;</iframe>
+        </div>
+
+        <div class="btn-group" style="justify-content:center;margin-top:1.75rem;">
+          <a class="btn btn-primary" href="https://docs.google.com/forms/d/e/1FAIpQLSc5PHCJdDhtSdrq-aVqYtOxm1znHV8OebNiUJCtee30koPVSA/viewform" target="_blank" rel="noopener noreferrer">Open Form in New Tab ${ICONS.external}</a>
+          <a class="btn btn-secondary" href="../">Back to NDT Tools</a>
         </div>
       </div>
     </section>`,
