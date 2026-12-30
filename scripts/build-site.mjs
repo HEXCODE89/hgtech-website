@@ -281,7 +281,7 @@ ${body}
             <img src="${p}assets/images/logo.png" alt="HG-Tech logo" width="32" height="32" loading="lazy">
             <span>HG-TECH</span>
           </a>
-          <p>Independent developer making offline audio apps, simple NDT reference tools, music plug-ins, and indie games.</p>
+          <p>Offline audio apps, simple NDT reference tools, music plug-ins, and arcade games—built with care and zero clutter.</p>
         </div>
 
         <div class="footer-col">
@@ -372,20 +372,20 @@ const pages = [
   // 1. HOME
   {
     relPath: 'index.html',
-    title: 'HG-Tech — Offline Audio Tools, Reference NDT Utilities & Indie Games',
-    description: 'Independent developer building practical, offline-first software across reference NDT utilities (RadRef RT, GU Calculator), audio production & mastering tools (HGTECH Audio DAW, Mastering wPy, Lowtide VST3), and indie games.',
+    title: 'HG-Tech — Offline Audio Tools, Reference NDT Utilities & Games',
+    description: 'Practical, offline-first software across reference NDT utilities (RadRef RT, GU Calculator), audio production & mastering tools (HGTECH Audio DAW, Mastering wPy, Lowtide VST3), and arcade games.',
     activeNav: 'home',
     body: `
     <section class="hero bg-grid">
       <div class="container hero-inner">
         <div class="hero-centered">
-          <div class="eyebrow"><span class="dot"></span> Independent Software Developer</div>
+          <div class="eyebrow"><span class="dot"></span> Offline-First Apps &amp; Tools</div>
           <h1>Good Ideas Into <span class="text-gradient">Useful Software</span></h1>
           <p class="hero-lead">
-            I'm an independent developer building practical, offline apps—including music and mastering tools, NDT study and reference utilities, audio plug-ins, and indie games. No subscriptions, no accounts, and no extra clutter.
+            Practical, offline apps built without subscriptions, accounts, or extra clutter—including music and mastering software, NDT study and reference tools, audio plug-ins, and arcade games.
           </p>
           <div class="btn-group hero-actions">
-            <a class="btn btn-primary btn-lg" href="#flagship">See My Projects ${ICONS.arrow}</a>
+            <a class="btn btn-primary btn-lg" href="#flagship">Explore Projects ${ICONS.arrow}</a>
             <a class="btn btn-secondary btn-lg" href="./commission/">Request a Commission</a>
           </div>
         </div>
@@ -416,7 +416,7 @@ const pages = [
         <div class="section-header">
           <div class="eyebrow"><span class="dot"></span> Featured Projects</div>
           <h2>Real Apps You Can Try Today</h2>
-          <p>Everything here is built independently with a focus on clean design, offline reliability, and real everyday usefulness.</p>
+          <p>Every app here is built with a focus on clean design, offline reliability, and real everyday usefulness.</p>
         </div>
 
         <div class="grid-2">
@@ -460,9 +460,9 @@ const pages = [
     <section class="section section-band">
       <div class="container">
         <div class="section-header centered">
-          <div class="eyebrow"><span class="dot"></span> Projects</div>
-          <h2>What I Build</h2>
-          <p>Four areas I focus on—built simply, kept offline where possible, and designed to be easy to use.</p>
+          <div class="eyebrow"><span class="dot"></span> Categories</div>
+          <h2>Apps, Tools &amp; Games</h2>
+          <p>Four focused areas—kept simple, offline where possible, and easy to pick up and use.</p>
         </div>
 
         <div class="grid-4">
@@ -567,7 +567,7 @@ const pages = [
         <div class="cta-panel">
           <div class="eyebrow"><span class="dot"></span> Work Together</div>
           <h2>Have an Idea You Want Built?</h2>
-          <p>Whether it's a custom audio plug-in, a small app, a game, or a handy tool, I work directly with you from the first idea to a working build.</p>
+          <p>Whether it's a custom audio plug-in, a small app, a game, or a handy tool, you work directly 1-on-1 from the first idea to a finished, working build.</p>
           <div class="btn-group">
             <a class="btn btn-primary btn-lg" href="mailto:hgtech.information@gmail.com">Contact HG-Tech</a>
             <a class="btn btn-secondary btn-lg" href="https://github.com/HEXCODE89" target="_blank" rel="noopener noreferrer">${ICONS.github} View GitHub (HEXCODE89)</a>
@@ -1728,7 +1728,7 @@ const pages = [
   {
     relPath: 'commission/index.html',
     title: 'Commission Work — Custom Apps, Plug-ins & Tools | HG-Tech',
-    description: 'Work 1-on-1 with an independent developer to build custom audio plug-ins, simple desktop/mobile/web apps, indie games, or helpful tools.',
+    description: 'Work 1-on-1 with HG-Tech to build custom audio plug-ins, simple desktop/mobile/web apps, arcade games, or helpful tools.',
     activeNav: 'commission',
     body: `
     <section class="hero bg-grid">
@@ -1736,7 +1736,7 @@ const pages = [
         <div class="eyebrow eyebrow-emerald"><span class="dot"></span> Open for Select Commissions</div>
         <h1>Custom Apps, Plug-ins &amp; <span class="text-gradient">Tools Built 1-on-1</span></h1>
         <p class="hero-lead">
-          Have an idea for a custom music plug-in, a simple desktop or mobile app, an indie game, or a helpful utility? I'm an independent developer—you work directly with me from start to finish, and we test an early working version together so you know it feels right before we wrap up.
+          Have an idea for a custom music plug-in, a simple desktop or mobile app, a game, or a helpful utility? You work directly 1-on-1 from start to finish, and we test an early working version together so you know it feels right before wrapping up.
         </p>
         <div class="btn-group hero-actions">
           <a class="btn btn-primary btn-lg" href="#request-form">Request a Commission ${ICONS.arrow}</a>
@@ -1758,9 +1758,9 @@ const pages = [
     <section class="section">
       <div class="container">
         <div class="section-header">
-          <div class="eyebrow"><span class="dot"></span> What I Can Build</div>
+          <div class="eyebrow"><span class="dot"></span> Custom Work</div>
           <h2>Honest, Hands-On Commission Work</h2>
-          <p>Let my finished projects speak for themselves—check out Mastering wPy, Lowtide CE-2B / CE-3B, RadRef RT, and Vinyl Cats - World Tour! to see the kind of apps I build.</p>
+          <p>Let the finished apps speak for themselves—check out Mastering wPy, Lowtide CE-2B / CE-3B, RadRef RT, and Vinyl Cats - World Tour! to see the kind of work delivered here.</p>
         </div>
 
         <div class="grid-2">
@@ -1813,7 +1813,7 @@ const pages = [
           <article class="card">
             <div class="card-num">03 / POLISH</div>
             <h3>Finish &amp; Polish</h3>
-            <p>I build out the rest of the features, test everything carefully, and tweak details based on your feedback.</p>
+            <p>Remaining features get built out, tested carefully, and tweaked based on your feedback.</p>
           </article>
           <article class="card">
             <div class="card-num">04 / DELIVERY</div>
