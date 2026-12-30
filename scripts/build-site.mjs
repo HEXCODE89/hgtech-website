@@ -29,6 +29,9 @@ const IMG_DIMS = {
   'roblox-upstream.png': [500, 156],
   'vinyl-cats.png': [1024, 576],
   'gu-calc.png': [1024, 576],
+  'cr-darkroom-hero.png': [1920, 1080],
+  'cr-darkroom-features.png': [1920, 1080],
+  'cr-darkroom-cover.png': [1200, 1600],
 };
 
 function prefixFor(relPath) {
@@ -641,15 +644,17 @@ const pages = [
           </article>
 
           <article class="card card-interactive">
-            <div class="card-icon">${ICONS.cpu}</div>
-            <div class="pill-row">
-              <span class="pill pill-amber">Coming Soon</span>
-              <span class="pill pill-cyan">Windows / Microsoft Store</span>
+            <div class="card-media">
+              ${imgTag('../', 'cr-darkroom-hero.png', 'CR-Darkroom Windows Computed Radiography viewer with radiographic cross-section and histogram', { priority: true, lazy: false })}
             </div>
-            <h3>CR Darkroom</h3>
-            <p>A dedicated Computed Radiography (CR) darkroom app for Windows—built for distraction-free offline radiograph review, clean contrast and brightness adjustments, and practical everyday CR study and reference.</p>
+            <div class="pill-row">
+              <span class="pill pill-cyan">Reference Only</span>
+              <span class="pill pill-amber">Coming Soon — Microsoft Store</span>
+            </div>
+            <h3>CR-Darkroom</h3>
+            <p><strong>Reference Only</strong> — Windows 16-bit DICONDE &amp; TIFF darkroom viewer with offline AI screening, a built-in 11-standard NDT reference library, and support for adding your own custom encrypted defect databases.</p>
             <div class="card-footer">
-              <a class="btn btn-primary btn-sm" href="./cr-darkroom/">Explore CR Darkroom ${ICONS.arrow}</a>
+              <a class="btn btn-primary btn-sm" href="./cr-darkroom/">Explore CR-Darkroom ${ICONS.arrow}</a>
             </div>
           </article>
 
@@ -866,23 +871,36 @@ const pages = [
   // 3B. CR DARKROOM (COMING SOON — WINDOWS / MICROSOFT STORE)
   {
     relPath: 'ndt/cr-darkroom/index.html',
-    title: 'CR Darkroom — Coming Soon to Microsoft Store (Windows) | HG-Tech',
-    description: 'CR Darkroom — A clean, offline Computed Radiography (CR) darkroom app coming soon to Windows on the Microsoft Store.',
+    title: 'CR-Darkroom — Reference-Only CR Viewer, AI Screening & Custom Databases | HG-Tech',
+    description: 'Reference Only — Windows 16-bit DICONDE & TIFF Computed Radiography darkroom viewer with offline AI screening, 11-standard reference library database, and custom customer-isolated defect databases. Coming soon to Microsoft Store.',
     activeNav: 'ndt',
+    includeLightbox: true,
     body: `
     <section class="hero bg-grid">
-      <div class="container hero-inner hero-centered">
-        <nav class="breadcrumbs" style="justify-content:center;" aria-label="Breadcrumb">
-          <a href="../../">Home</a> <span>/</span> <a href="../">NDT</a> <span>/</span> <span aria-current="page">CR Darkroom</span>
+      <div class="container hero-inner">
+        <nav class="breadcrumbs" aria-label="Breadcrumb">
+          <a href="../../">Home</a> <span>/</span> <a href="../">NDT</a> <span>/</span> <span aria-current="page">CR-Darkroom</span>
         </nav>
-        <div class="eyebrow eyebrow-amber"><span class="dot"></span> Coming Soon to Microsoft Store (Windows)</div>
-        <h1>CR <span class="text-gradient">Darkroom</span></h1>
-        <p class="hero-lead">
-          A focused, offline Computed Radiography (CR) darkroom app for Windows—built to keep image review clean, distraction-free, and easy to use for everyday reference and study.
-        </p>
-        <div class="btn-group hero-actions">
-          <a class="btn btn-primary btn-lg" href="mailto:hgtech.information@gmail.com?subject=CR%20Darkroom%20Windows%20Launch%20Updates">Notify Me on Launch</a>
-          <a class="btn btn-secondary btn-lg" href="../radref-rt/">Also See RadRef RT</a>
+
+        <div class="hero-split">
+          <div>
+            <div class="eyebrow eyebrow-amber"><span class="dot"></span> Reference Only &bull; Coming Soon to Microsoft Store (Windows)</div>
+            <h1>CR-<span class="text-gradient">Darkroom</span></h1>
+            <p class="hero-lead">
+              <strong>Reference Only</strong> — A 16-bit DICONDE &amp; TIFF Computed Radiography darkroom app for Windows with offline AI analysis (strictly for preliminary reference), a built-in 11-standard NDT library database, and encrypted support for integrating your own custom defect databases.
+            </p>
+            <p style="margin-top:0.85rem;font-size:0.88rem;color:var(--text-muted);">
+              For informational, educational, and preliminary reference use only — always verify all findings independently with qualified, certified NDT personnel.
+            </p>
+            <div class="btn-group hero-actions">
+              <a class="btn btn-primary btn-lg" href="mailto:hgtech.information@gmail.com?subject=CR-Darkroom%20Windows%20Launch%20Updates">Get Launch Updates</a>
+              <a class="btn btn-secondary btn-lg" href="../radref-rt/">Also See RadRef RT</a>
+            </div>
+          </div>
+
+          <div class="hero-media-frame">
+            ${imgTag('../../', 'cr-darkroom-hero.png', 'CR-Darkroom Windows Computed Radiography darkroom interface preview', { priority: true, lazy: false })}
+          </div>
         </div>
       </div>
     </section>
@@ -890,29 +908,74 @@ const pages = [
     <section class="section">
       <div class="container">
         <div class="section-header">
-          <div class="eyebrow"><span class="dot"></span> Overview</div>
-          <h2>What to Expect in CR Darkroom</h2>
-          <p>Currently in final preparation for its upcoming Windows release on the Microsoft Store.</p>
+          <div class="eyebrow"><span class="dot"></span> Core Features</div>
+          <h2>Reference-Only AI, Standard Libraries &amp; Custom Databases</h2>
+          <p>Built for Windows 10 and 11 with a zero-glare grayscale darkroom interface, local-first analysis, and clear Reference-Only safeguards.</p>
         </div>
 
         <div class="grid-3">
           <article class="card">
-            <div class="card-num">01 / PLATFORM</div>
-            <h3>Built for Windows</h3>
-            <p>Designed cleanly for Windows 10 and Windows 11 desktops and laptops, distributed through the Microsoft Store for simple, reliable installs and updates.</p>
+            <div class="card-num">01 / REFERENCE-ONLY AI</div>
+            <h3>Local &amp; Optional AI Analysis</h3>
+            <p>Run offline computer-vision anomaly pre-scans—or pair with local Ollama or optional opt-in Vision AI—to highlight areas of interest for preliminary study and reference. External cloud AI is disabled by default, and all AI outputs are strictly <strong>Reference Only</strong>.</p>
           </article>
 
           <article class="card">
-            <div class="card-num">02 / DARKROOM FOCUS</div>
-            <h3>Distraction-Free CR Workspace</h3>
-            <p>A dark, low-glare interface crafted specifically around Computed Radiography image review, contrast tuning, and clear visual focus.</p>
+            <div class="card-num">02 / BUILT-IN DATABASES</div>
+            <h3>11-Standard Reference Library</h3>
+            <p>Ships with an expanded offline database covering <strong>11 NDT standards</strong> (ASME VIII UW-51, ASME B31.3, API 1104, AWS D1.1, AASHTO/AWS D1.5, ISO 10675-1/2, ASTM E155, E446/E186/E280, E1742, and E2698/E2445), <strong>21 discontinuity profiles</strong>, and <strong>13 film &amp; CR artifact rule-outs</strong>.</p>
           </article>
 
           <article class="card">
-            <div class="card-num">03 / LOCAL &amp; OFFLINE</div>
-            <h3>Offline-First Design</h3>
-            <p>Runs locally on your Windows machine without requiring cloud uploads or online accounts—ready whenever you need it.</p>
+            <div class="card-num">03 / CUSTOM DATABASES</div>
+            <h3>Integrate Your Own Databases</h3>
+            <p>Build and integrate your own custom reference and defect libraries tailored to your specific parts, customers, or training programs—stored inside customer-isolated, <strong>AES-256-GCM encrypted</strong> local vaults.</p>
           </article>
+
+          <article class="card">
+            <div class="card-num">04 / DARKROOM VIEWER</div>
+            <h3>Pure Achromatic 16-Bit Viewing</h3>
+            <p>Open ASTM E2339 DICONDE (<code>.dcm</code>) and 16-bit TIFF files read-only with SHA-256 integrity verification, 16-bit Window/Level histograms, GA/GS curves, Dynamic Range Compression, Split-Curtain &amp; Blink A/B compare, and Magnifier Loupe.</p>
+          </article>
+
+          <article class="card">
+            <div class="card-num">05 / METROLOGY</div>
+            <h3>Calibrated Measurements &amp; ROI</h3>
+            <p>Place calibrated linear calipers (mm / inches), angle protractors, rectangular or elliptical ROI SNR &amp; CNR boxes, and line intensity profiles directly on raw 14/16-bit pixel data.</p>
+          </article>
+
+          <article class="card">
+            <div class="card-num">06 / SAFEGUARDS</div>
+            <h3>Built-In Reference-Only Notices</h3>
+            <p>Every workspace view, exported annotated PNG snapshot, and printable HTML/PDF report carries clear <strong>Reference Only — Verify Independently</strong> banners to keep training and preliminary review unmistakably distinct from formal certification.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-band">
+      <div class="container">
+        <div class="section-header">
+          <div class="eyebrow"><span class="dot"></span> Release Visuals</div>
+          <h2>CR-Darkroom Artwork &amp; Preview</h2>
+          <p>Click any image to view full resolution.</p>
+        </div>
+
+        <div class="gallery-grid">
+          <button type="button" class="gallery-item" data-lightbox-src="../../assets/images/cr-darkroom-hero.png" data-lightbox-alt="CR-Darkroom — Windows Computed Radiography Hero Visual">
+            ${imgTag('../../', 'cr-darkroom-hero.png', 'CR-Darkroom Windows Computed Radiography hero graphic')}
+            <span class="gallery-caption"><span>CR-Darkroom Hero</span><span style="color:var(--accent-bright);font-family:var(--font-mono);font-size:0.75rem;">Zoom</span></span>
+          </button>
+
+          <button type="button" class="gallery-item" data-lightbox-src="../../assets/images/cr-darkroom-features.png" data-lightbox-alt="CR-Darkroom — 14/16-Bit DICONDE, Offline AI & Encrypted Vault Highlights">
+            ${imgTag('../../', 'cr-darkroom-features.png', 'CR-Darkroom feature card showing DICONDE, Offline AI, and AES-256-GCM Vault')}
+            <span class="gallery-caption"><span>Core Capabilities</span><span style="color:var(--accent-bright);font-family:var(--font-mono);font-size:0.75rem;">Zoom</span></span>
+          </button>
+
+          <button type="button" class="gallery-item gallery-item-tall" data-lightbox-src="../../assets/images/cr-darkroom-cover.png" data-lightbox-alt="CR-Darkroom — Store Cover Artwork">
+            ${imgTag('../../', 'cr-darkroom-cover.png', 'CR-Darkroom radiographic turbine cover art')}
+            <span class="gallery-caption"><span>Store Cover Art</span><span style="color:var(--accent-bright);font-family:var(--font-mono);font-size:0.75rem;">Zoom</span></span>
+          </button>
         </div>
       </div>
     </section>
@@ -921,10 +984,10 @@ const pages = [
       <div class="container">
         <div class="cta-panel">
           <div class="eyebrow eyebrow-amber"><span class="dot"></span> Microsoft Store Release</div>
-          <h2>Coming Soon to Windows</h2>
-          <p>Screenshots, detailed feature breakdowns, and the direct Microsoft Store download link will be posted here as soon as CR Darkroom launches.</p>
+          <h2>Coming Soon to Windows 10 &amp; 11</h2>
+          <p>The direct Microsoft Store download link will be added right here as soon as CR-Darkroom goes live.</p>
           <div class="btn-group">
-            <a class="btn btn-primary" href="mailto:hgtech.information@gmail.com?subject=CR%20Darkroom%20Inquiry">Contact HG-Tech</a>
+            <a class="btn btn-primary" href="mailto:hgtech.information@gmail.com?subject=CR-Darkroom%20Windows%20Launch%20Updates">Email for Launch Updates</a>
             <a class="btn btn-secondary" href="../">Back to NDT Tools</a>
           </div>
         </div>
