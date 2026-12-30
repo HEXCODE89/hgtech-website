@@ -281,7 +281,7 @@ ${body}
             <img src="${p}assets/images/logo.png" alt="HG-Tech logo" width="32" height="32" loading="lazy">
             <span>HG-TECH</span>
           </a>
-          <p>Independent software &amp; engineering studio building offline-first audio DSP suites, aerospace NDT inspection workstations, and interactive worlds.</p>
+          <p>Independent developer making offline audio apps, simple NDT reference tools, music plug-ins, and indie games.</p>
         </div>
 
         <div class="footer-col">
@@ -372,40 +372,40 @@ const pages = [
   // 1. HOME
   {
     relPath: 'index.html',
-    title: 'HG-Tech — Precision NDT Engineering, Offline Audio DSP & Interactive Worlds',
-    description: 'HG-Tech builds reliable, offline-first software across aerospace NDT radiographic inspection (RadRef RT, GU Calculator), 64-bit audio production & mastering (HGTECH Audio DAW, Mastering wPy, Lowtide VST3), and interactive games.',
+    title: 'HG-Tech — Offline Audio Tools, Reference NDT Utilities & Indie Games',
+    description: 'Independent developer building practical, offline-first software across reference NDT utilities (RadRef RT, GU Calculator), audio production & mastering tools (HGTECH Audio DAW, Mastering wPy, Lowtide VST3), and indie games.',
     activeNav: 'home',
     body: `
     <section class="hero bg-grid">
       <div class="container hero-inner">
         <div class="hero-centered">
-          <div class="eyebrow"><span class="dot"></span> Offline-First Engineering &amp; Creative Software Studio</div>
-          <h1>Turning Great Ideas Into <span class="text-gradient">Precision Tools</span></h1>
+          <div class="eyebrow"><span class="dot"></span> Independent Software Developer</div>
+          <h1>Turning Good Ideas Into <span class="text-gradient">Useful Software</span></h1>
           <p class="hero-lead">
-            HG-Tech engineers aerospace-grade NDT radiographic workstations, 64-bit offline audio DAW &amp; mastering consoles, analog-modeled VST3 plug-ins, and original interactive worlds—built with zero bloat and zero cloud lock-in.
+            I'm an independent developer building practical, offline apps—including music and mastering tools, NDT study and reference utilities, audio plug-ins, and indie games. No subscriptions, no accounts, and no extra clutter.
           </p>
           <div class="btn-group hero-actions">
-            <a class="btn btn-primary btn-lg" href="#flagship">Explore Flagship Products ${ICONS.arrow}</a>
+            <a class="btn btn-primary btn-lg" href="#flagship">See My Projects ${ICONS.arrow}</a>
             <a class="btn btn-secondary btn-lg" href="./commission/">Request a Commission</a>
           </div>
         </div>
 
-        <div class="metrics-strip" aria-label="HG-Tech engineering standards">
+        <div class="metrics-strip" aria-label="HG-Tech core approach">
           <div class="metric-item">
             <div class="metric-value">100% Offline</div>
-            <div class="metric-label">Local-first processing &amp; zero cloud lock-in</div>
+            <div class="metric-label">Apps run right on your device—no cloud required</div>
           </div>
           <div class="metric-item">
-            <div class="metric-value">16-Bit &amp; 64-Bit</div>
-            <div class="metric-label">DICONDE NDT metrology &amp; studio DSP engines</div>
+            <div class="metric-value">No Subscriptions</div>
+            <div class="metric-label">Simple tools you can download and keep</div>
           </div>
           <div class="metric-item">
-            <div class="metric-value">Zero Subscriptions</div>
-            <div class="metric-label">Clean standalone tools you actually own</div>
+            <div class="metric-value">Real Shipped Apps</div>
+            <div class="metric-label">Desktop apps, mobile apps, plug-ins &amp; web games</div>
           </div>
           <div class="metric-item">
-            <div class="metric-value">Cross-Platform</div>
-            <div class="metric-label">Windows, macOS, Android, VST3, REAPER &amp; Web</div>
+            <div class="metric-value">Direct 1-on-1 Work</div>
+            <div class="metric-label">Talk straight to the person building your project</div>
           </div>
         </div>
       </div>
@@ -414,9 +414,9 @@ const pages = [
     <section id="flagship" class="section">
       <div class="container">
         <div class="section-header">
-          <div class="eyebrow"><span class="dot"></span> Flagship Releases</div>
-          <h2>Built for Mission-Critical &amp; Studio Workflows</h2>
-          <p>Flagship engineering applications combining industrial compliance, hardware-inspired 3D interfaces, and uncompromising local performance.</p>
+          <div class="eyebrow"><span class="dot"></span> Featured Projects</div>
+          <h2>Real Apps You Can Try Today</h2>
+          <p>Everything here is built independently with a focus on clean design, offline reliability, and real everyday usefulness.</p>
         </div>
 
         <div class="grid-2">
@@ -460,34 +460,34 @@ const pages = [
     <section class="section section-band">
       <div class="container">
         <div class="section-header centered">
-          <div class="eyebrow"><span class="dot"></span> Disciplines</div>
-          <h2>What We Build</h2>
-          <p>Four specialized product lines united by clean architecture, high-craft interfaces, and zero unnecessary bloat.</p>
+          <div class="eyebrow"><span class="dot"></span> Projects</div>
+          <h2>What I Build</h2>
+          <p>Four areas I focus on—built simply, kept offline where possible, and designed to be easy to use.</p>
         </div>
 
         <div class="grid-4">
           <article class="card card-interactive">
             <div class="card-icon">${ICONS.wave}</div>
-            <h3>Audio DSP &amp; VST3 Plugins</h3>
-            <p>Mastering suites, analog-modeled chorus effects (Lowtide CE-2B / CE-3B), and REAPER ReaPack tools built for musicians and engineers.</p>
+            <h3>Music &amp; Audio Plug-ins</h3>
+            <p>Offline recording apps, mastering tools, and bass chorus plug-ins (Lowtide CE-2B / CE-3B) for musicians and producers.</p>
             <div class="card-footer">
-              <a class="btn btn-ghost btn-sm" href="./music/">Audio Suite ${ICONS.arrow}</a>
+              <a class="btn btn-ghost btn-sm" href="./music/">Audio Apps ${ICONS.arrow}</a>
             </div>
           </article>
 
           <article class="card card-interactive">
             <div class="card-icon">${ICONS.shield}</div>
-            <h3>Precision NDT Tools</h3>
-            <p>Field-ready radiographic engineering utilities including GU Calculator (RT/CR) and RadRef RT designed for speed, compliance, and accuracy.</p>
+            <h3>NDT Reference Tools</h3>
+            <p>Simple radiographic calculators and study tools—like GU Calculator and RadRef RT (Reference Only)—for students and field reference.</p>
             <div class="card-footer">
-              <a class="btn btn-ghost btn-sm" href="./ndt/">NDT Suite ${ICONS.arrow}</a>
+              <a class="btn btn-ghost btn-sm" href="./ndt/">NDT Tools ${ICONS.arrow}</a>
             </div>
           </article>
 
           <article class="card card-interactive">
             <div class="card-icon">${ICONS.gamepad}</div>
-            <h3>Indie Games &amp; Worlds</h3>
-            <p>Original cross-platform indie titles (Vinyl Cats - World Tour!) and interactive Roblox experiences crafted for replayability.</p>
+            <h3>Indie Games</h3>
+            <p>Fun browser games like Vinyl Cats - World Tour! and Roblox games like Upstream Madness made to jump in and play right away.</p>
             <div class="card-footer">
               <a class="btn btn-ghost btn-sm" href="./games/">Play Arcade ${ICONS.arrow}</a>
             </div>
@@ -495,8 +495,8 @@ const pages = [
 
           <article class="card card-interactive">
             <div class="card-icon">${ICONS.cpu}</div>
-            <h3>Utilities &amp; Innovations</h3>
-            <p>Custom desktop, mobile, and AI-assisted applications engineered with clean interfaces and direct engineer-to-client delivery.</p>
+            <h3>Custom Apps &amp; Tools</h3>
+            <p>Small desktop, mobile, and web tools built 1-on-1 to match your idea—without agency pricing or unnecessary complexity.</p>
             <div class="card-footer">
               <a class="btn btn-ghost btn-sm" href="./commission/">Commissions ${ICONS.arrow}</a>
             </div>
@@ -565,9 +565,9 @@ const pages = [
     <section class="section section-tight">
       <div class="container">
         <div class="cta-panel">
-          <div class="eyebrow"><span class="dot"></span> Engineering Philosophy</div>
-          <h2>Turning Great Ideas Into Precision Tools</h2>
-          <p>Every HG-Tech project starts with a simple engineering goal: build reliable, high-craft software that makes creative and technical work effortless.</p>
+          <div class="eyebrow"><span class="dot"></span> Work Together</div>
+          <h2>Have an Idea You Want Built?</h2>
+          <p>Whether it's a custom audio plug-in, a small app, a game, or a handy tool, I work directly with you from the first idea to a working build.</p>
           <div class="btn-group">
             <a class="btn btn-primary btn-lg" href="mailto:hgtech.information@gmail.com">Contact HG-Tech</a>
             <a class="btn btn-secondary btn-lg" href="https://github.com/HEXCODE89" target="_blank" rel="noopener noreferrer">${ICONS.github} View GitHub (HEXCODE89)</a>
@@ -1727,16 +1727,16 @@ const pages = [
   // 13. COMMISSION (FIXES CLIPPED BANNER & DUPLICATED TEXT)
   {
     relPath: 'commission/index.html',
-    title: 'Commission Work — Custom Software, Audio DSP & NDT Tools | HG-Tech',
-    description: 'Hire HG-Tech for custom VST3 audio plug-ins, cross-platform desktop/mobile/web apps, indie games, Roblox worlds, and specialized NDT utilities.',
+    title: 'Commission Work — Custom Apps, Plug-ins & Tools | HG-Tech',
+    description: 'Work 1-on-1 with an independent developer to build custom audio plug-ins, simple desktop/mobile/web apps, indie games, or helpful tools.',
     activeNav: 'commission',
     body: `
     <section class="hero bg-grid">
       <div class="container hero-inner hero-centered">
-        <div class="eyebrow eyebrow-emerald"><span class="dot"></span> Open for Select Commission Work</div>
-        <h1>Custom Engineering &amp; <span class="text-gradient">Production Software</span></h1>
+        <div class="eyebrow eyebrow-emerald"><span class="dot"></span> Open for Select Commissions</div>
+        <h1>Custom Apps, Plug-ins &amp; <span class="text-gradient">Tools Built 1-on-1</span></h1>
         <p class="hero-lead">
-          Have an idea for a custom VST3 audio plugin, cross-platform desktop or mobile app, indie game, or specialized engineering utility? HG-Tech turns your concept into clean, reliable, production-ready software tailored to your exact specifications.
+          Have an idea for a custom music plug-in, a simple desktop or mobile app, an indie game, or a helpful utility? I'm an independent developer—you work directly with me from start to finish, and we test an early working version together so you know it feels right before we wrap up.
         </p>
         <div class="btn-group hero-actions">
           <a class="btn btn-primary btn-lg" href="#request-form">Request a Commission ${ICONS.arrow}</a>
@@ -1744,13 +1744,13 @@ const pages = [
         </div>
 
         <div class="pill-row" style="justify-content:center;margin-top:2rem;">
-          <span class="pill pill-cyan">C++20 / JUCE VST3</span>
-          <span class="pill pill-cyan">Python / DSP</span>
-          <span class="pill">REAPER ReaPack</span>
-          <span class="pill">Next.js / Web</span>
-          <span class="pill">Android / Google Play</span>
+          <span class="pill pill-cyan">VST3 Audio Plug-ins</span>
+          <span class="pill pill-cyan">Python &amp; Desktop Apps</span>
+          <span class="pill">REAPER Tools</span>
+          <span class="pill">Web Apps</span>
+          <span class="pill">Android Apps</span>
           <span class="pill">Blender 3D</span>
-          <span class="pill">Roblox</span>
+          <span class="pill">Roblox Games</span>
         </div>
       </div>
     </section>
@@ -1758,34 +1758,34 @@ const pages = [
     <section class="section">
       <div class="container">
         <div class="section-header">
-          <div class="eyebrow"><span class="dot"></span> Services</div>
-          <h2>Available Commission Services</h2>
-          <p>Backed by shipped HG-Tech products including Mastering wPy, Lowtide CE-2B / CE-3B, RadRef RT/CR, and Vinyl Cats - World Tour!</p>
+          <div class="eyebrow"><span class="dot"></span> What I Can Build</div>
+          <h2>Honest, Hands-On Commission Work</h2>
+          <p>Let my finished projects speak for themselves—check out Mastering wPy, Lowtide CE-2B / CE-3B, RadRef RT, and Vinyl Cats - World Tour! to see the kind of apps I build.</p>
         </div>
 
         <div class="grid-2">
           <article class="card">
             <div class="card-icon">${ICONS.wave}</div>
-            <h3>Audio DSP &amp; VST3 Plugins</h3>
-            <p>Custom mastering processors, analog-modeled effects, REAPER JSFX/Lua scripts, and bespoke hardware-styled interfaces.</p>
+            <h3>Audio &amp; Music Plug-ins</h3>
+            <p>Custom sound effects, mastering tools, REAPER scripts, and clean hardware-style controls for musicians and producers.</p>
           </article>
 
           <article class="card">
             <div class="card-icon">${ICONS.cpu}</div>
             <h3>Desktop, Mobile &amp; Web Apps</h3>
-            <p>Cross-platform Windows, Android, and web utilities engineered for speed, offline reliability, and clean usability.</p>
+            <p>Fast, offline-friendly apps for Windows, Android, and the web with simple, easy-to-use layouts.</p>
           </article>
 
           <article class="card">
             <div class="card-icon">${ICONS.gamepad}</div>
-            <h3>Games &amp; Interactive Worlds</h3>
-            <p>Custom Roblox experiences, interactive web arcade games, gameplay systems, and 3D asset pipelines.</p>
+            <h3>Indie Games &amp; Roblox</h3>
+            <p>Custom Roblox worlds, browser arcade games, fun gameplay features, and 3D assets.</p>
           </article>
 
           <article class="card">
             <div class="card-icon">${ICONS.shield}</div>
-            <h3>NDT &amp; Technical Utilities</h3>
-            <p>Specialized radiographic calculators, inspection tools, and custom workflow automation built for field precision.</p>
+            <h3>Calculators &amp; Helpful Tools</h3>
+            <p>Custom calculators, study and reference apps, and everyday tools that save time and keep work organized.</p>
           </article>
         </div>
       </div>
@@ -1794,31 +1794,31 @@ const pages = [
     <section class="section section-band">
       <div class="container">
         <div class="section-header">
-          <div class="eyebrow"><span class="dot"></span> Delivery Process</div>
-          <h2>How We Work</h2>
-          <p>Available for fixed-milestone builds and custom engineering contracts &bull; Direct engineer-to-client communication &bull; Clean installers, documentation, and source handoff.</p>
+          <div class="eyebrow"><span class="dot"></span> Simple Process</div>
+          <h2>How It Works</h2>
+          <p>Clear scope &amp; fair milestones &bull; Direct 1-on-1 communication &bull; Working test version before final handoff.</p>
         </div>
 
         <div class="grid-4">
           <article class="card">
-            <div class="card-num">01 / DISCOVERY</div>
-            <h3>Discovery &amp; Scope</h3>
-            <p>We align on your goals, target platforms, technical requirements, timeline, and clear milestone deliverables.</p>
+            <div class="card-num">01 / CHAT &amp; PLAN</div>
+            <h3>Chat &amp; Plan</h3>
+            <p>We talk through your idea, what platforms you need, your timeline, and clear pricing before starting.</p>
           </article>
           <article class="card">
-            <div class="card-num">02 / PROTOTYPE</div>
-            <h3>Working Prototype</h3>
-            <p>You receive an early functional build to validate architecture, core DSP/gameplay feel, and user flow.</p>
+            <div class="card-num">02 / TEST BUILD</div>
+            <h3>Early Test Build</h3>
+            <p>You get a working early version quickly so you can try it out and make sure it's heading in the right direction.</p>
           </article>
           <article class="card">
-            <div class="card-num">03 / PRODUCTION</div>
-            <h3>Full Production &amp; QA</h3>
-            <p>Complete implementation, cross-platform testing, UI polish, and iterative refinement based on your feedback.</p>
+            <div class="card-num">03 / POLISH</div>
+            <h3>Finish &amp; Polish</h3>
+            <p>I build out the rest of the features, test everything carefully, and tweak details based on your feedback.</p>
           </article>
           <article class="card">
-            <div class="card-num">04 / HANDOFF</div>
-            <h3>Packaging &amp; Handoff</h3>
-            <p>Delivery of clean installers, source code/builds, documentation, and post-launch support.</p>
+            <div class="card-num">04 / DELIVERY</div>
+            <h3>Clean Delivery</h3>
+            <p>You get your finished installers, files, and clear instructions—plus follow-up help if anything comes up.</p>
           </article>
         </div>
       </div>
