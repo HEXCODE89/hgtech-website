@@ -67,6 +67,8 @@ const ICONS = {
   shield: `<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l8 4v6c0 5.25-3.4 9.74-8 11-4.6-1.26-8-5.75-8-11V6l8-4z"/><path d="M9 12l2 2 4-4"/></svg>`,
   gamepad: `<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="6" width="20" height="12" rx="4"/><path d="M6 12h4M8 10v4M15 11h.01M18 13h.01"/></svg>`,
   cpu: `<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 1v5M15 1v5M9 18v5M15 18v5M1 9h5M1 15h5M18 9h5M18 15h5"/></svg>`,
+  sun: `<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>`,
+  moon: `<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z"/></svg>`,
 };
 
 function renderPage({
@@ -95,6 +97,8 @@ function renderPage({
   <meta property="og:type" content="website">
   <meta property="og:url" content="${canonicalUrl}">
   <meta property="og:image" content="https://www.hgtech.info/assets/images/logo.png">
+  <meta name="color-scheme" content="light dark">
+  <script>try{const s=localStorage.getItem('color-scheme');if(s==='light'||s==='dark')document.querySelector('meta[name="color-scheme"]').content=s;}catch{}</script>
   <meta name="theme-color" content="#06080d">
   <link rel="icon" type="image/png" href="${p}assets/images/logo.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -327,9 +331,13 @@ ${body}
 
       <div class="footer-bottom">
         <span>&copy; 2026 <a href="https://www.hgtech.info/">HG-Tech</a> &bull; All rights reserved.</span>
-        <div style="display:flex;gap:1.25rem;flex-wrap:wrap;">
+        <div style="display:flex;align-items:center;gap:1.25rem;flex-wrap:wrap;">
           <a href="${p}privacy-policy/">Master Privacy Policy</a>
           <a href="mailto:hgtech.information@gmail.com">Contact Support</a>
+          <button type="button" class="theme-toggle" data-theme-toggle>
+            <span class="theme-opt theme-opt-light">${ICONS.sun}<span>Light mode</span><span class="sr-only"> — switch to light theme</span></span>
+            <span class="theme-opt theme-opt-dark">${ICONS.moon}<span>Dark mode</span><span class="sr-only"> — switch to dark theme</span></span>
+          </button>
         </div>
       </div>
     </div>

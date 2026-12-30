@@ -64,7 +64,67 @@ if (lightbox && lightboxImg && lightboxTitle) {
   lightboxClose?.addEventListener('click', () => lightbox.close());
 }
 
-// 4. Copy-to-clipboard buttons (e.g., REAPER ReaPack URLs)
+// 5. Light / Dark Mode Toggle (Two-state override synced with <meta name="color-scheme"> & localStorage)
+const colorSchemeMeta = document.querySelector('meta[name="color-scheme"]');
+const themeColorMeta = document.querySelector('meta[name="theme-color"]');
+const darkQuery = window.matchMedia('(prefers-color-scheme: dark)');
+
+function getStoredScheme() {
+  try {
+    const val = localStorage.getItem('color-scheme');
+    return val === 'light' || val === 'dark' ? val : null;
+  } catch {
+    return null;
+  }
+}
+
+function getSystemScheme() {
+  return darkQuery.matches ? 'dark' : 'light';
+}
+
+function applyColorScheme(stored) {
+  const effective = stored ?? getSystemScheme();
+  if (colorSchemeMeta) {
+    colorSchemeMeta.content = stored ?? 'light dark';
+  }
+  if (themeColorMeta) {
+    themeColorMeta.content = effective === 'light' ? '#f8fafc' : '#06080d';
+  }
+}
+
+applyColorScheme(getStoredScheme());
+
+document.querySelectorAll('[data-theme-toggle]').forEach((btn) => {
+  btn.addEventListener('click', () => {
+    const current = getStoredScheme() ?? getSystemScheme();
+    const target = current === 'dark' ? 'light' : 'dark';
+    const system = getSystemScheme();
+    try {
+      if (target === system) {
+        localStorage.removeItem('color-scheme');
+        applyColorScheme(null);
+      } else {
+        localStorage.setItem('color-scheme', target);
+        applyColorScheme(target);
+      }
+    } catch {
+      applyColorScheme(target);
+    }
+  });
+});
+
+window.addEventListener('storage', (e) => {
+  if (e.key === 'color-scheme') {
+    applyColorScheme(getStoredScheme());
+  }
+});
+
+darkQuery.addEventListener('change', () => {
+  if (!getStoredScheme()) {
+    applyColorScheme(null);
+  }
+});
+
 document.querySelectorAll('[data-copy-text]').forEach((btn) => {
   btn.addEventListener('click', async () => {
     const text = btn.getAttribute('data-copy-text');
