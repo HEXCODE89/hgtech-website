@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mastering wPy — 5-Stage Offline 64-Bit Studio Mastering Console | HG-Tech</title>
+  <meta name="description" content="5-stage offline 64-bit DSP audio mastering console for Desktop (Windows/macOS), Web, Native VST3/Standalone, REAPER ReaPack, and Android.">
+  <link rel="canonical" href="https://www.hgtech.info/music/mastering-wpy/">
+  <meta property="og:title" content="Mastering wPy — 5-Stage Offline 64-Bit Studio Mastering Console | HG-Tech">
+  <meta property="og:description" content="5-stage offline 64-bit DSP audio mastering console for Desktop (Windows/macOS), Web, Native VST3/Standalone, REAPER ReaPack, and Android.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.hgtech.info/music/mastering-wpy/">
+  <meta property="og:image" content="https://www.hgtech.info/assets/images/logo.png">
+  <meta name="theme-color" content="#06080d">
+  <link rel="icon" type="image/png" href="../../assets/images/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../assets/css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../../">
+        <img src="../../assets/images/logo.png" alt="HG-Tech logo" width="34" height="34">
+        <span>HG-TECH</span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li class="nav-item">
+            <a class="nav-link" href="../../">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="../../ndt/">NDT <svg class="nav-chevron" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+            <ul class="nav-dropdown" aria-label="NDT tools">
+              <li>
+                <a class="dropdown-link" href="../../ndt/">
+                  <span class="dropdown-title">NDT Engineering Suite</span>
+                  <span class="dropdown-desc">Radiographic inspection &amp; field reference tools</span>
+                </a>
+              </li>
+              <li>
+                <a class="dropdown-link" href="../../ndt/radref-rt/">
+                  <span class="dropdown-title">RadRef RT</span>
+                  <span class="dropdown-desc">Reference Only — 16-bit DICONDE, NDT schools &amp; training</span>
+                </a>
+              </li>
+              <li>
+                <a class="dropdown-link" href="../../ndt/gu-calculator-geometric-unsharpness-rtcr/">
+                  <span class="dropdown-title">GU Calculator (RT/CR)</span>
+                  <span class="dropdown-desc">Interactive geometric unsharpness &amp; code check</span>
+                </a>
+              </li>
+            </ul>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="../../music/" aria-current="page">Music <svg class="nav-chevron" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+            <ul class="nav-dropdown" aria-label="Music software">
+              <li>
+                <a class="dropdown-link" href="../../music/">
+                  <span class="dropdown-title">Audio Suite Overview</span>
+                  <span class="dropdown-desc">100% offline production &amp; 64-bit mastering</span>
+                </a>
+              </li>
+              <li>
+                <a class="dropdown-link" href="../../music/hgtech-audio-daw/">
+                  <span class="dropdown-title">HGTECH Audio DAW</span>
+                  <span class="dropdown-desc">Multi-track recorder, 3D steel mixer &amp; 8-pad sampler</span>
+                </a>
+              </li>
+              <li>
+                <a class="dropdown-link" href="../../music/mastering-wpy/">
+                  <span class="dropdown-title">Mastering wPy</span>
+                  <span class="dropdown-desc">5-stage offline studio mastering console</span>
+                </a>
+              </li>
+            </ul>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="../../plugins/">Plug-ins <svg class="nav-chevron" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+            <ul class="nav-dropdown" aria-label="VST3 and ReaPack plug-ins">
+              <li>
+                <a class="dropdown-link" href="../../plugins/">
+                  <span class="dropdown-title">All VST3 &amp; ReaPack</span>
+                  <span class="dropdown-desc">Analog-modeled audio plug-ins for REAPER &amp; DAWs</span>
+                </a>
+              </li>
+              <li>
+                <a class="dropdown-link" href="../../vst3-daw-plug-ins-reapack/chorus-ensemble-lowtide-ce-3b-reapack-import-link/">
+                  <span class="dropdown-title">Lowtide CE-3B</span>
+                  <span class="dropdown-desc">Stereo bass chorus ensemble VST3 &amp; ReaPack</span>
+                </a>
+              </li>
+              <li>
+                <a class="dropdown-link" href="../../vst3-daw-plug-ins-reapack/bass-chorus-lowtide-ce-2b-reapack-import-link/">
+                  <span class="dropdown-title">Lowtide CE-2B</span>
+                  <span class="dropdown-desc">Analog BBD bass chorus VST3 &amp; ReaPack</span>
+                </a>
+              </li>
+            </ul>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="../../games/">Games <svg class="nav-chevron" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+            <ul class="nav-dropdown" aria-label="Games and interactive worlds">
+              <li>
+                <a class="dropdown-link" href="../../games/">
+                  <span class="dropdown-title">HG-Tech Arcade</span>
+                  <span class="dropdown-desc">Vinyl Cats World Tour &amp; indie web games</span>
+                </a>
+              </li>
+              <li>
+                <a class="dropdown-link" href="../../games/roblox/">
+                  <span class="dropdown-title">Roblox — Upstream Madness</span>
+                  <span class="dropdown-desc">Fast-paced survival swimmer across 4 worlds</span>
+                </a>
+              </li>
+            </ul>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="../../commission/">Commission</a>
+          </li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a class="icon-btn" href="https://github.com/HEXCODE89" target="_blank" rel="noopener noreferrer" aria-label="HG-Tech on GitHub (HEXCODE89)">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
+        </a>
+        <a class="btn btn-primary btn-sm header-cta-desktop" href="../../commission/">Start a Project</a>
+        <button type="button" class="icon-btn mobile-menu-btn" data-mobile-menu-open aria-label="Open navigation menu" aria-controls="mobile-nav-drawer">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <dialog id="mobile-nav-drawer" class="mobile-nav-dialog" closedby="any" aria-label="Site navigation">
+    <div class="mobile-nav-head">
+      <a class="brand" href="../../">
+        <img src="../../assets/images/logo.png" alt="HG-Tech logo" width="30" height="30">
+        <span>HG-TECH</span>
+      </a>
+      <button type="button" class="icon-btn" data-mobile-menu-close aria-label="Close navigation menu" autofocus>
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+    </div>
+    <nav class="mobile-nav-body" aria-label="Mobile navigation">
+      <div>
+        <div class="mobile-nav-group-title">Overview</div>
+        <ul class="mobile-nav-links">
+          <li><a href="../../">Home</a></li>
+          <li><a href="../../commission/">Commission Work</a></li>
+          <li><a href="../../privacy-policy/">Privacy Policy</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="mobile-nav-group-title">NDT Engineering</div>
+        <ul class="mobile-nav-links">
+          <li><a href="../../ndt/">NDT Suite Overview</a></li>
+          <li><a href="../../ndt/radref-rt/">RadRef RT</a></li>
+          <li><a href="../../ndt/gu-calculator-geometric-unsharpness-rtcr/">GU Calculator (RT/CR)</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="mobile-nav-group-title">Audio &amp; VST3 Plug-ins</div>
+        <ul class="mobile-nav-links">
+          <li><a href="../../music/">Audio Suite Overview</a></li>
+          <li><a href="../../music/hgtech-audio-daw/">HGTECH Audio DAW</a></li>
+          <li><a href="../../music/mastering-wpy/">Mastering wPy</a></li>
+          <li><a href="../../plugins/">VST3 &amp; ReaPack Hub</a></li>
+          <li><a href="../../vst3-daw-plug-ins-reapack/chorus-ensemble-lowtide-ce-3b-reapack-import-link/">Lowtide CE-3B</a></li>
+          <li><a href="../../vst3-daw-plug-ins-reapack/bass-chorus-lowtide-ce-2b-reapack-import-link/">Lowtide CE-2B</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="mobile-nav-group-title">Games</div>
+        <ul class="mobile-nav-links">
+          <li><a href="../../games/">Interactive Arcade</a></li>
+          <li><a href="../../games/roblox/">Roblox — Upstream Madness</a></li>
+        </ul>
+      </div>
+      <a class="btn btn-primary" href="../../commission/">Request a Commission</a>
+    </nav>
+  </dialog>
+
+  <main id="main-content">
+
+    <section class="hero bg-grid">
+      <div class="container hero-inner">
+        <nav class="breadcrumbs" aria-label="Breadcrumb">
+          <a href="../../">Home</a> <span>/</span> <a href="../">Music</a> <span>/</span> <span aria-current="page">Mastering wPy</span>
+        </nav>
+
+        <div class="hero-split">
+          <div>
+            <div class="eyebrow"><span class="dot"></span> 5-Stage Offline 64-Bit Studio Mastering Console</div>
+            <h1>Mastering <span class="text-gradient">wPy</span></h1>
+            <p class="hero-lead">
+              Engineered with 64-bit DSP for Desktop (Windows / macOS), Web Console, Native VST3 / Standalone, REAPER ReaPack, and Android — 100% offline with zero subscriptions, zero cloud uploads, and zero data collection.
+            </p>
+            <div class="btn-group hero-actions">
+              <a class="btn btn-primary btn-lg" href="https://github.com/HEXCODE89/mastering-wpy" target="_blank" rel="noopener noreferrer"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg> GitHub Suite <svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.5 3.5H3.5v9h9v-3M9.5 2.5h4v4M13.5 2.5L7 9"/></svg></a>
+              <a class="btn btn-secondary btn-lg" href="https://github.com/HEXCODE89/mastering-wpy-reapack" target="_blank" rel="noopener noreferrer">REAPER ReaPack Repo <svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.5 3.5H3.5v9h9v-3M9.5 2.5h4v4M13.5 2.5L7 9"/></svg></a>
+            </div>
+          </div>
+
+          <div class="hero-media-frame">
+            <img src="../../assets/images/wpy-1.png" alt="Mastering wPy 3D hardware-styled 5-stage studio mastering console" width="1280" height="719" fetchpriority="high">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <div class="eyebrow"><span class="dot"></span> Signal Chain</div>
+          <h2>5-Stage Mastering Signal Chain</h2>
+          <p>A calibrated, end-to-end 64-bit floating-point mastering pipeline modeled on classic analog hardware topologies.</p>
+        </div>
+
+        <div class="signal-flow" aria-label="5-stage audio mastering flow">
+          <div class="signal-stage">
+            <div class="signal-stage-num">STAGE 01</div>
+            <strong>Input &amp; Subsonic</strong>
+            <span>Trim (&plusmn;12 dB) &amp; 24 dB/oct Butterworth HPF (15–45 Hz)</span>
+          </div>
+          <div class="signal-stage">
+            <div class="signal-stage-num">STAGE 02</div>
+            <strong>Mid/Side EQ</strong>
+            <span>Mono-sum sub-bass HPF, stereo width bell &amp; air shelves</span>
+          </div>
+          <div class="signal-stage">
+            <div class="signal-stage-num">STAGE 03</div>
+            <strong>Analog Dynamics</strong>
+            <span>Soft-knee optical leveler + discrete VCA bus comp</span>
+          </div>
+          <div class="signal-stage">
+            <div class="signal-stage-num">STAGE 04</div>
+            <strong>4x Saturation</strong>
+            <span>Oversampled Clean, Nickel, Iron &amp; Steel transformers</span>
+          </div>
+          <div class="signal-stage">
+            <div class="signal-stage-num">STAGE 05</div>
+            <strong>LUFS &amp; ISP Limiter</strong>
+            <span>ITU-R BS.1770-4 zero-overshoot 4x true-peak ceiling</span>
+          </div>
+        </div>
+
+        <div class="grid-3" style="margin-top:1.75rem;">
+          <article class="card">
+            <div class="card-num">01 / CONDITIONING</div>
+            <h3>Input &amp; Subsonic Conditioning</h3>
+            <p>Precision Trim (&minus;12 to +12 dB) &amp; 24 dB/oct Butterworth HPF (15–45 Hz) with live subsonic response display.</p>
+          </article>
+          <article class="card">
+            <div class="card-num">02 / TONAL BALANCE</div>
+            <h3>Mid/Side Proportional-Q EQ</h3>
+            <p>Independent Mid/Side sculpting with mono-sum sub-bass HPF (60–250 Hz), stereo width bell, and air shelves.</p>
+          </article>
+          <article class="card">
+            <div class="card-num">03 / GLUE &amp; LEVELING</div>
+            <h3>Dual-Stage Analog Dynamics</h3>
+            <p>Soft-knee optical leveler paired with a discrete VCA bus compressor featuring a dedicated sidechain high-pass filter.</p>
+          </article>
+          <article class="card">
+            <div class="card-num">04 / HARMONICS</div>
+            <h3>4x Transformer Saturation</h3>
+            <p>Alias-free 4x oversampled harmonic saturation with selectable Clean, Nickel, Iron, and Steel core transformer profiles.</p>
+          </article>
+          <article class="card">
+            <div class="card-num">05 / LOUDNESS</div>
+            <h3>LUFS &amp; True-Peak Limiter</h3>
+            <p>ITU-R BS.1770-4 zero-overshoot 4x inter-sample peak (ISP) brickwall limiting &amp; loudness-matched A/B auditioning.</p>
+          </article>
+          <article class="card">
+            <div class="card-num">ECOSYSTEM &amp; PRIVACY</div>
+            <h3>Multi-Platform &amp; 100% Offline</h3>
+            <p>Desktop (Windows / macOS), Web Console, Native JUCE 8 VST3 / Standalone, REAPER ReaPack, and Android — zero subscriptions, zero cloud uploads, zero data collection.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-band">
+      <div class="container">
+        <div class="section-header">
+          <div class="eyebrow"><span class="dot"></span> Hardware-Styled UI</div>
+          <h2>Console &amp; Module Gallery</h2>
+          <p>Click any screenshot to view full resolution.</p>
+        </div>
+
+        <div class="gallery-grid">
+          
+          <button type="button" class="gallery-item" data-lightbox-src="../../assets/images/wpy-1.png" data-lightbox-alt="Mastering wPy — 3D Hardware Mastering Console Overview">
+            <img src="../../assets/images/wpy-1.png" alt="Mastering wPy — 3D Hardware Mastering Console Overview" width="1280" height="719" loading="lazy">
+            <span class="gallery-caption"><span>Mastering wPy — 3D Hardware Mastering Console Overview</span><span style="color:var(--accent-bright);font-family:var(--font-mono);font-size:0.75rem;">Zoom</span></span>
+          </button>
+          <button type="button" class="gallery-item" data-lightbox-src="../../assets/images/wpy-2.png" data-lightbox-alt="Mid/Side Proportional-Q Equalizer & Subsonic Filter">
+            <img src="../../assets/images/wpy-2.png" alt="Mid/Side Proportional-Q Equalizer & Subsonic Filter" width="1280" height="728" loading="lazy">
+            <span class="gallery-caption"><span>Mid/Side Proportional-Q Equalizer & Subsonic Filter</span><span style="color:var(--accent-bright);font-family:var(--font-mono);font-size:0.75rem;">Zoom</span></span>
+          </button>
+          <button type="button" class="gallery-item" data-lightbox-src="../../assets/images/wpy-3.png" data-lightbox-alt="Dual-Stage Optical + VCA Dynamics & Metering">
+            <img src="../../assets/images/wpy-3.png" alt="Dual-Stage Optical + VCA Dynamics & Metering" width="1280" height="831" loading="lazy">
+            <span class="gallery-caption"><span>Dual-Stage Optical + VCA Dynamics & Metering</span><span style="color:var(--accent-bright);font-family:var(--font-mono);font-size:0.75rem;">Zoom</span></span>
+          </button>
+          <button type="button" class="gallery-item" data-lightbox-src="../../assets/images/wpy-4.png" data-lightbox-alt="4x Oversampled Transformer Saturation Stage">
+            <img src="../../assets/images/wpy-4.png" alt="4x Oversampled Transformer Saturation Stage" width="1165" height="756" loading="lazy">
+            <span class="gallery-caption"><span>4x Oversampled Transformer Saturation Stage</span><span style="color:var(--accent-bright);font-family:var(--font-mono);font-size:0.75rem;">Zoom</span></span>
+          </button>
+          <button type="button" class="gallery-item" data-lightbox-src="../../assets/images/wpy-5.png" data-lightbox-alt="ITU-R BS.1770-4 LUFS Telemetry & True-Peak Limiter">
+            <img src="../../assets/images/wpy-5.png" alt="ITU-R BS.1770-4 LUFS Telemetry & True-Peak Limiter" width="1165" height="756" loading="lazy">
+            <span class="gallery-caption"><span>ITU-R BS.1770-4 LUFS Telemetry & True-Peak Limiter</span><span style="color:var(--accent-bright);font-family:var(--font-mono);font-size:0.75rem;">Zoom</span></span>
+          </button>
+          <button type="button" class="gallery-item gallery-item-tall" data-lightbox-src="../../assets/images/wpy-6.png" data-lightbox-alt="Mastering wPy Compact / Mobile Console Module">
+            <img src="../../assets/images/wpy-6.png" alt="Mastering wPy Compact / Mobile Console Module" width="1000" height="1024" loading="lazy">
+            <span class="gallery-caption"><span>Mastering wPy Compact / Mobile Console Module</span><span style="color:var(--accent-bright);font-family:var(--font-mono);font-size:0.75rem;">Zoom</span></span>
+          </button>
+        </div>
+
+        <div class="accordion-stack" style="margin-top:2.75rem;">
+          <details class="accordion">
+            <summary>Technical Deep Dive: How Python Works as an Audio Mastering Tool</summary>
+            <div class="accordion-body">
+              <p>Python is often thought of as a scripting or data-science language, yet it is a remarkably capable platform for <strong>studio-grade audio mastering</strong>. Rather than computing millions of audio samples per second in slow interpreted loops, Mastering wPy uses Python as a clean orchestrator over compiled C, C++, and Fortran DSP kernels.</p>
+
+              <h3 style="margin-top:1.5rem;margin-bottom:0.6rem;">1. Python as a Native DSP Orchestrator</h3>
+              <div class="data-table-wrap">
+                <table class="data-table">
+                  <thead>
+                    <tr>
+                      <th>Library / Layer</th>
+                      <th>Underlying Engine</th>
+                      <th>Role in Mastering wPy</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr><td><code>NumPy</code></td><td>C / BLAS / SIMD</td><td>Vectorized <code>float64</code> stereo arrays <code>(N, 2)</code>, Mid/Side matrix math, gain &amp; waveshaping</td></tr>
+                    <tr><td><code>SciPy</code></td><td>C / Fortran</td><td>24 dB/oct Butterworth SOS filtering, 4x polyphase oversampling &amp; resampling to 48 kHz</td></tr>
+                    <tr><td><code>Pedalboard</code></td><td>C++ / JUCE</td><td>High-speed compiled audio dynamics and studio effects processing</td></tr>
+                    <tr><td><code>pyloudnorm</code></td><td>NumPy / SciPy</td><td>ITU-R BS.1770-4 integrated LUFS loudness measurement &amp; K-weighting</td></tr>
+                    <tr><td><code>soundfile</code> / <code>FFmpeg</code></td><td>libsndfile / C</td><td>Lossless 24-bit / 48 kHz WAV export and 320 kbps CBR MP3 encoding</td></tr>
+                    <tr><td><code>PySide6</code> / Web / JUCE 8</td><td>Qt6 / Next.js / C++20</td><td>Cross-platform 3D hardware desktop, web console, and native VST3/AAX targets</td></tr>
+                  </tbody>
+                </table>
+              </div>
+
+              <h3 style="margin-top:1.5rem;margin-bottom:0.6rem;">2. How Audio Lives Inside Python</h3>
+              <p>Loaded audio is normalized into a two-dimensional stereo <code>float64</code> array of shape <code>(N, 2)</code> at 48 kHz via polyphase resampling. Operating in 64-bit IEEE-754 floating-point eliminates cumulative quantization noise across chained EQ, compression, and saturation stages, while dB-to-linear gain conversions (<code>g = 10^(dB / 20)</code>) run as vectorized SIMD operations.</p>
+
+              <h3 style="margin-top:1.5rem;margin-bottom:0.6rem;">3. Objective Telemetry &amp; Loudness-Matched A/B</h3>
+              <p>Inside <code>dsp/engine.py</code>, <code>measure_telemetry()</code> computes a structured <code>MasteringReport</code> (integrated LUFS, true-peak dBTP, crest factor, stereo correlation, and sub-bass balance). Automatic gain compensation (<code>ab_raw_match_gain_db</code>) lets engineers compare raw vs. mastered audio at identical perceived loudness—preventing louder-sounds-better bias.</p>
+
+              <h3 style="margin-top:1.5rem;margin-bottom:0.6rem;">4. Threading &amp; Real-Time Trade-Offs</h3>
+              <p>Because Python's Global Interpreter Lock (GIL) makes raw Python unsuitable for sub-millisecond real-time audio callbacks, Mastering wPy separates UI responsiveness from DSP rendering using dedicated worker threads (<code>QThread</code> + <code>sounddevice</code> on desktop, Web Audio API on web) and compiles the real-time plugin counterpart natively in C++20 / JUCE 8 VST3.</p>
+
+              <h3 style="margin-top:1.5rem;margin-bottom:0.6rem;">5. Developer Quick Reference</h3>
+              <ul class="feature-list">
+                <li><strong>Core DSP Engine:</strong> <code>dsp/engine.py</code> — 5-stage mastering chain &amp; telemetry suite.</li>
+                <li><strong>Signature Presets:</strong> <code>presets/signature/</code> — curated genre &amp; delivery targets.</li>
+                <li><strong>Run Desktop Console:</strong> <code>python -m desktop.main</code> &bull; Run automated DSP verification: <code>pytest -v</code>.</li>
+              </ul>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="../../">
+            <img src="../../assets/images/logo.png" alt="HG-Tech logo" width="32" height="32" loading="lazy">
+            <span>HG-TECH</span>
+          </a>
+          <p>Independent software &amp; engineering studio building offline-first audio DSP suites, aerospace NDT inspection workstations, and interactive worlds.</p>
+        </div>
+
+        <div class="footer-col">
+          <h4>NDT Engineering</h4>
+          <ul class="footer-links">
+            <li><a href="../../ndt/">NDT Overview</a></li>
+            <li><a href="../../ndt/radref-rt/">RadRef RT</a></li>
+            <li><a href="../../ndt/gu-calculator-geometric-unsharpness-rtcr/">GU Calculator (RT/CR)</a></li>
+            <li><a href="https://apps.microsoft.com/detail/9P038KK9TCRC" target="_blank" rel="noopener noreferrer">Microsoft Store</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Audio &amp; Plug-ins</h4>
+          <ul class="footer-links">
+            <li><a href="../../music/">Audio Suite</a></li>
+            <li><a href="../../music/hgtech-audio-daw/">HGTECH Audio DAW</a></li>
+            <li><a href="../../music/mastering-wpy/">Mastering wPy</a></li>
+            <li><a href="../../plugins/">VST3 &amp; ReaPack Plug-ins</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Studio &amp; Legal</h4>
+          <ul class="footer-links">
+            <li><a href="../../games/">Games &amp; Arcade</a></li>
+            <li><a href="../../commission/">Commission Work</a></li>
+            <li><a href="https://github.com/HEXCODE89" target="_blank" rel="noopener noreferrer">GitHub (HEXCODE89)</a></li>
+            <li><a href="mailto:hgtech.information@gmail.com">hgtech.information@gmail.com</a></li>
+            <li><a href="../../privacy-policy/">Privacy Policy</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2026 <a href="https://www.hgtech.info/">HG-Tech</a> &bull; All rights reserved.</span>
+        <div style="display:flex;gap:1.25rem;flex-wrap:wrap;">
+          <a href="../../privacy-policy/">Master Privacy Policy</a>
+          <a href="mailto:hgtech.information@gmail.com">Contact Support</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <dialog id="image-lightbox" class="lightbox-dialog" closedby="any" aria-labelledby="lightbox-caption-title">
+    <div class="lightbox-bar">
+      <h2 id="lightbox-caption-title" class="lightbox-title" data-lightbox-title>Screenshot Preview</h2>
+      <button type="button" class="icon-btn" data-lightbox-close aria-label="Close image preview" autofocus>
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+    </div>
+    <div class="lightbox-body">
+      <img src="" alt="" data-lightbox-img>
+    </div>
+  </dialog>
+  <script type="module" src="../../assets/js/main.js"></script>
+
+</body>
+</html>

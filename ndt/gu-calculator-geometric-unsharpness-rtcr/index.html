@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GU Calculator — Geometric Unsharpness (RT/CR) | HG-Tech</title>
+  <meta name="description" content="Interactive RT/CR geometric unsharpness (Ug) calculator with live ray-geometry diagram, in/mm conversion, ASME/ASTM/AWS/API code checks, and printable PDF report.">
+  <link rel="canonical" href="https://www.hgtech.info/ndt/gu-calculator-geometric-unsharpness-rtcr/">
+  <meta property="og:title" content="GU Calculator — Geometric Unsharpness (RT/CR) | HG-Tech">
+  <meta property="og:description" content="Interactive RT/CR geometric unsharpness (Ug) calculator with live ray-geometry diagram, in/mm conversion, ASME/ASTM/AWS/API code checks, and printable PDF report.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.hgtech.info/ndt/gu-calculator-geometric-unsharpness-rtcr/">
+  <meta property="og:image" content="https://www.hgtech.info/assets/images/logo.png">
+  <meta name="theme-color" content="#06080d">
+  <link rel="icon" type="image/png" href="../../assets/images/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../assets/css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../../">
+        <img src="../../assets/images/logo.png" alt="HG-Tech logo" width="34" height="34">
+        <span>HG-TECH</span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li class="nav-item">
+            <a class="nav-link" href="../../">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="../../ndt/" aria-current="page">NDT <svg class="nav-chevron" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+            <ul class="nav-dropdown" aria-label="NDT tools">
+              <li>
+                <a class="dropdown-link" href="../../ndt/">
+                  <span class="dropdown-title">NDT Engineering Suite</span>
+                  <span class="dropdown-desc">Radiographic inspection &amp; field reference tools</span>
+                </a>
+              </li>
+              <li>
+                <a class="dropdown-link" href="../../ndt/radref-rt/">
+                  <span class="dropdown-title">RadRef RT</span>
+                  <span class="dropdown-desc">Reference Only — 16-bit DICONDE, NDT schools &amp; training</span>
+                </a>
+              </li>
+              <li>
+                <a class="dropdown-link" href="../../ndt/gu-calculator-geometric-unsharpness-rtcr/">
+                  <span class="dropdown-title">GU Calculator (RT/CR)</span>
+                  <span class="dropdown-desc">Interactive geometric unsharpness &amp; code check</span>
+                </a>
+              </li>
+            </ul>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="../../music/">Music <svg class="nav-chevron" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+            <ul class="nav-dropdown" aria-label="Music software">
+              <li>
+                <a class="dropdown-link" href="../../music/">
+                  <span class="dropdown-title">Audio Suite Overview</span>
+                  <span class="dropdown-desc">100% offline production &amp; 64-bit mastering</span>
+                </a>
+              </li>
+              <li>
+                <a class="dropdown-link" href="../../music/hgtech-audio-daw/">
+                  <span class="dropdown-title">HGTECH Audio DAW</span>
+                  <span class="dropdown-desc">Multi-track recorder, 3D steel mixer &amp; 8-pad sampler</span>
+                </a>
+              </li>
+              <li>
+                <a class="dropdown-link" href="../../music/mastering-wpy/">
+                  <span class="dropdown-title">Mastering wPy</span>
+                  <span class="dropdown-desc">5-stage offline studio mastering console</span>
+                </a>
+              </li>
+            </ul>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="../../plugins/">Plug-ins <svg class="nav-chevron" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+            <ul class="nav-dropdown" aria-label="VST3 and ReaPack plug-ins">
+              <li>
+                <a class="dropdown-link" href="../../plugins/">
+                  <span class="dropdown-title">All VST3 &amp; ReaPack</span>
+                  <span class="dropdown-desc">Analog-modeled audio plug-ins for REAPER &amp; DAWs</span>
+                </a>
+              </li>
+              <li>
+                <a class="dropdown-link" href="../../vst3-daw-plug-ins-reapack/chorus-ensemble-lowtide-ce-3b-reapack-import-link/">
+                  <span class="dropdown-title">Lowtide CE-3B</span>
+                  <span class="dropdown-desc">Stereo bass chorus ensemble VST3 &amp; ReaPack</span>
+                </a>
+              </li>
+              <li>
+                <a class="dropdown-link" href="../../vst3-daw-plug-ins-reapack/bass-chorus-lowtide-ce-2b-reapack-import-link/">
+                  <span class="dropdown-title">Lowtide CE-2B</span>
+                  <span class="dropdown-desc">Analog BBD bass chorus VST3 &amp; ReaPack</span>
+                </a>
+              </li>
+            </ul>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="../../games/">Games <svg class="nav-chevron" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+            <ul class="nav-dropdown" aria-label="Games and interactive worlds">
+              <li>
+                <a class="dropdown-link" href="../../games/">
+                  <span class="dropdown-title">HG-Tech Arcade</span>
+                  <span class="dropdown-desc">Vinyl Cats World Tour &amp; indie web games</span>
+                </a>
+              </li>
+              <li>
+                <a class="dropdown-link" href="../../games/roblox/">
+                  <span class="dropdown-title">Roblox — Upstream Madness</span>
+                  <span class="dropdown-desc">Fast-paced survival swimmer across 4 worlds</span>
+                </a>
+              </li>
+            </ul>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="../../commission/">Commission</a>
+          </li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a class="icon-btn" href="https://github.com/HEXCODE89" target="_blank" rel="noopener noreferrer" aria-label="HG-Tech on GitHub (HEXCODE89)">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
+        </a>
+        <a class="btn btn-primary btn-sm header-cta-desktop" href="../../commission/">Start a Project</a>
+        <button type="button" class="icon-btn mobile-menu-btn" data-mobile-menu-open aria-label="Open navigation menu" aria-controls="mobile-nav-drawer">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <dialog id="mobile-nav-drawer" class="mobile-nav-dialog" closedby="any" aria-label="Site navigation">
+    <div class="mobile-nav-head">
+      <a class="brand" href="../../">
+        <img src="../../assets/images/logo.png" alt="HG-Tech logo" width="30" height="30">
+        <span>HG-TECH</span>
+      </a>
+      <button type="button" class="icon-btn" data-mobile-menu-close aria-label="Close navigation menu" autofocus>
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+    </div>
+    <nav class="mobile-nav-body" aria-label="Mobile navigation">
+      <div>
+        <div class="mobile-nav-group-title">Overview</div>
+        <ul class="mobile-nav-links">
+          <li><a href="../../">Home</a></li>
+          <li><a href="../../commission/">Commission Work</a></li>
+          <li><a href="../../privacy-policy/">Privacy Policy</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="mobile-nav-group-title">NDT Engineering</div>
+        <ul class="mobile-nav-links">
+          <li><a href="../../ndt/">NDT Suite Overview</a></li>
+          <li><a href="../../ndt/radref-rt/">RadRef RT</a></li>
+          <li><a href="../../ndt/gu-calculator-geometric-unsharpness-rtcr/">GU Calculator (RT/CR)</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="mobile-nav-group-title">Audio &amp; VST3 Plug-ins</div>
+        <ul class="mobile-nav-links">
+          <li><a href="../../music/">Audio Suite Overview</a></li>
+          <li><a href="../../music/hgtech-audio-daw/">HGTECH Audio DAW</a></li>
+          <li><a href="../../music/mastering-wpy/">Mastering wPy</a></li>
+          <li><a href="../../plugins/">VST3 &amp; ReaPack Hub</a></li>
+          <li><a href="../../vst3-daw-plug-ins-reapack/chorus-ensemble-lowtide-ce-3b-reapack-import-link/">Lowtide CE-3B</a></li>
+          <li><a href="../../vst3-daw-plug-ins-reapack/bass-chorus-lowtide-ce-2b-reapack-import-link/">Lowtide CE-2B</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="mobile-nav-group-title">Games</div>
+        <ul class="mobile-nav-links">
+          <li><a href="../../games/">Interactive Arcade</a></li>
+          <li><a href="../../games/roblox/">Roblox — Upstream Madness</a></li>
+        </ul>
+      </div>
+      <a class="btn btn-primary" href="../../commission/">Request a Commission</a>
+    </nav>
+  </dialog>
+
+  <main id="main-content">
+
+    <section class="hero bg-grid" style="padding-block:clamp(2.5rem,5vw,4rem);">
+      <div class="container hero-inner">
+        <nav class="breadcrumbs no-print" aria-label="Breadcrumb">
+          <a href="../../">Home</a> <span>/</span> <a href="../">NDT</a> <span>/</span> <span aria-current="page">GU Calculator</span>
+        </nav>
+        <div class="eyebrow"><span class="dot"></span> Native RT / CR Radiographic Engineering Tool</div>
+        <h1>GU Calculator <span class="text-gradient">(RT/CR)</span></h1>
+        <p class="hero-lead">
+          Compute Geometric Unsharpness (<em>U<sub>g</sub> = F &times; OFD / SOD</em>), magnification (<em>M</em>), and minimum required source-to-object distance against governing radiographic code limits—100% locally in your browser.
+        </p>
+        <div class="btn-group hero-actions no-print" style="margin-top:1.35rem;">
+          <a class="btn btn-primary" href="https://gucalculator.com/" target="_blank" rel="noopener noreferrer">Open Official gucalculator.com <svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.5 3.5H3.5v9h9v-3M9.5 2.5h4v4M13.5 2.5L7 9"/></svg></a>
+          <a class="btn btn-secondary" href="../radref-rt/">Explore RadRef RT</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-tight">
+      <div class="container">
+        <div class="calc-layout">
+          <div class="calc-panel">
+            <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:1rem;">
+              <div>
+                <h2 style="font-size:1.3rem;">Exposure Parameters</h2>
+                <p style="font-size:0.86rem;margin-top:0.2rem;">Switch units or input distance mode at any time.</p>
+              </div>
+              <div style="display:flex;gap:0.65rem;flex-wrap:wrap;">
+                <div class="segmented-control" role="group" aria-label="Unit system">
+                  <button type="button" class="segmented-btn" data-unit="in" aria-pressed="true">in</button>
+                  <button type="button" class="segmented-btn" data-unit="mm" aria-pressed="false">mm</button>
+                </div>
+                <div class="segmented-control" role="group" aria-label="Distance entry mode">
+                  <button type="button" class="segmented-btn" data-mode="sod" aria-pressed="true">SOD &amp; OFD</button>
+                  <button type="button" class="segmented-btn" data-mode="sfd" aria-pressed="false">SFD &amp; OFD</button>
+                </div>
+              </div>
+            </div>
+
+            <form class="form-grid" onsubmit="return false;">
+              <div class="field-group">
+                <label class="field-label" for="calc-focal">
+                  <span>F — Effective Focal Spot Size</span>
+                  <span class="field-hint">Units: <span data-unit-label>in</span></span>
+                </label>
+                <input id="calc-focal" class="field-input" type="number" step="0.005" min="0.001" value="0.125">
+              </div>
+
+              <div class="field-group">
+                <label class="field-label" for="calc-dist-primary">
+                  <span id="calc-dist-primary-label">SOD — Source-to-Object Distance</span>
+                  <span class="field-hint">Units: <span data-unit-label>in</span></span>
+                </label>
+                <input id="calc-dist-primary" class="field-input" type="number" step="0.5" min="0.1" value="34.0">
+              </div>
+
+              <div class="field-group">
+                <label class="field-label" for="calc-ofd">
+                  <span>OFD (t) — Object-to-Film / Detector Distance</span>
+                  <span class="field-hint">Units: <span data-unit-label>in</span></span>
+                </label>
+                <input id="calc-ofd" class="field-input" type="number" step="0.05" min="0" value="1.5">
+              </div>
+
+              <div class="field-group">
+                <label class="field-label" for="calc-preset">
+                  <span>Governing Code Limit (Max U<sub>g</sub>)</span>
+                  <span class="field-hint">Reference Check</span>
+                </label>
+                <select id="calc-preset" class="field-select">
+                  <option value="asme-under2">ASME Sec. V Art. 2 — Material &lt; 2 in (0.020 in / 0.51 mm)</option>
+                  <option value="asme-2to3">ASME Sec. V Art. 2 — Material 2–3 in (0.030 in / 0.76 mm)</option>
+                  <option value="asme-3to4">ASME Sec. V Art. 2 — Material 3–4 in (0.040 in / 1.02 mm)</option>
+                  <option value="asme-over4">ASME Sec. V Art. 2 — Material &gt; 4 in (0.070 in / 1.78 mm)</option>
+                  <option value="astm-e1742">ASTM E1742 Aerospace Critical (0.008 in / 0.20 mm)</option>
+                  <option value="aws-d11">AWS D1.1 Structural Steel (0.020 in / 0.51 mm)</option>
+                  <option value="api-1104">API 1104 Pipeline Welds (0.020 in / 0.51 mm)</option>
+                  <option value="custom">Custom Max Ug Limit…</option>
+                </select>
+              </div>
+
+              <div class="field-group" id="calc-custom-limit-wrap" hidden>
+                <label class="field-label" for="calc-custom-limit">
+                  <span>Custom Max U<sub>g</sub> Limit</span>
+                  <span class="field-hint">Units: <span data-unit-label>in</span></span>
+                </label>
+                <input id="calc-custom-limit" class="field-input" type="number" step="0.001" min="0.0005" value="0.020">
+              </div>
+
+              <div class="btn-group no-print" style="margin-top:0.4rem;">
+                <button type="button" id="calc-print-btn" class="btn btn-primary">Export / Print PDF</button>
+                <button type="button" id="calc-reset-btn" class="btn btn-secondary">Reset Defaults</button>
+              </div>
+            </form>
+          </div>
+
+          <div class="calc-panel" aria-live="polite">
+            <div class="readout-hero">
+              <div>
+                <div class="readout-cell-label">Geometric Unsharpness (U<sub>g</sub>)</div>
+                <div id="out-ug" class="readout-big">0.0055 in</div>
+                <div id="out-ug-alt" style="font-family:var(--font-mono);font-size:0.78rem;color:var(--text-muted);margin-top:0.3rem;">= 0.1401 mm</div>
+              </div>
+              <div id="out-status" class="status-badge status-pass">PASSES CODE</div>
+            </div>
+
+            <div class="readout-grid">
+              <div class="readout-cell">
+                <div class="readout-cell-label">Magnification (M = SFD / SOD)</div>
+                <div id="out-mag" class="readout-cell-value">1.044&times;</div>
+              </div>
+              <div class="readout-cell">
+                <div class="readout-cell-label">Min Required SOD</div>
+                <div id="out-min-sod" class="readout-cell-value">9.38 in</div>
+              </div>
+              <div class="readout-cell">
+                <div class="readout-cell-label">Computed SFD</div>
+                <div id="out-sfd" class="readout-cell-value">35.50 in</div>
+              </div>
+              <div class="readout-cell">
+                <div class="readout-cell-label">Computed SOD</div>
+                <div id="out-sod" class="readout-cell-value">34.00 in</div>
+              </div>
+            </div>
+
+            <p id="out-margin-note" style="font-size:0.9rem;color:var(--text-secondary);">Within governing limit.</p>
+          </div>
+        </div>
+
+        <div class="data-table-wrap no-print" style="margin-top:2.5rem;">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Equation</th>
+                <th>Formula</th>
+                <th>Engineering Notes</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Geometric Unsharpness</td>
+                <td><code>Ug = (F &times; OFD) / SOD</code></td>
+                <td>Penumbra width projected on the film or CR phosphor plate; equivalently <code>Ug = F &times; (M &minus; 1)</code>.</td>
+              </tr>
+              <tr>
+                <td>Magnification Factor</td>
+                <td><code>M = SFD / SOD = (SOD + OFD) / SOD</code></td>
+                <td>Closer object-to-detector placement (lower OFD) reduces both magnification and penumbra blur.</td>
+              </tr>
+              <tr>
+                <td>Minimum Required SOD</td>
+                <td><code>SOD_min = (F &times; OFD) / Ug_max</code></td>
+                <td>Minimum source-to-object standoff required to stay within your selected governing code limit.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="../../">
+            <img src="../../assets/images/logo.png" alt="HG-Tech logo" width="32" height="32" loading="lazy">
+            <span>HG-TECH</span>
+          </a>
+          <p>Independent software &amp; engineering studio building offline-first audio DSP suites, aerospace NDT inspection workstations, and interactive worlds.</p>
+        </div>
+
+        <div class="footer-col">
+          <h4>NDT Engineering</h4>
+          <ul class="footer-links">
+            <li><a href="../../ndt/">NDT Overview</a></li>
+            <li><a href="../../ndt/radref-rt/">RadRef RT</a></li>
+            <li><a href="../../ndt/gu-calculator-geometric-unsharpness-rtcr/">GU Calculator (RT/CR)</a></li>
+            <li><a href="https://apps.microsoft.com/detail/9P038KK9TCRC" target="_blank" rel="noopener noreferrer">Microsoft Store</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Audio &amp; Plug-ins</h4>
+          <ul class="footer-links">
+            <li><a href="../../music/">Audio Suite</a></li>
+            <li><a href="../../music/hgtech-audio-daw/">HGTECH Audio DAW</a></li>
+            <li><a href="../../music/mastering-wpy/">Mastering wPy</a></li>
+            <li><a href="../../plugins/">VST3 &amp; ReaPack Plug-ins</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Studio &amp; Legal</h4>
+          <ul class="footer-links">
+            <li><a href="../../games/">Games &amp; Arcade</a></li>
+            <li><a href="../../commission/">Commission Work</a></li>
+            <li><a href="https://github.com/HEXCODE89" target="_blank" rel="noopener noreferrer">GitHub (HEXCODE89)</a></li>
+            <li><a href="mailto:hgtech.information@gmail.com">hgtech.information@gmail.com</a></li>
+            <li><a href="../../privacy-policy/">Privacy Policy</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2026 <a href="https://www.hgtech.info/">HG-Tech</a> &bull; All rights reserved.</span>
+        <div style="display:flex;gap:1.25rem;flex-wrap:wrap;">
+          <a href="../../privacy-policy/">Master Privacy Policy</a>
+          <a href="mailto:hgtech.information@gmail.com">Contact Support</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="../../assets/js/main.js"></script>
+  <script type="module" src="../../assets/js/gu-calculator.js"></script>
+</body>
+</html>
