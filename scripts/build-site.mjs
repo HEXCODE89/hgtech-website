@@ -382,7 +382,7 @@ const pages = [
           <div class="eyebrow"><span class="dot"></span> Offline-First Apps &amp; Tools</div>
           <h1>Good Ideas Into <span class="text-gradient">Useful Software</span></h1>
           <p class="hero-lead">
-            Practical, offline apps built without subscriptions, accounts, or extra clutter—including music and mastering software, NDT study and reference tools, audio plug-ins, and arcade games.
+            Practical, offline-first apps built without accounts or extra clutter—including music and mastering software, NDT study and reference tools, audio plug-ins, and arcade games.
           </p>
           <div class="btn-group hero-actions">
             <a class="btn btn-primary btn-lg" href="#flagship">Explore Projects ${ICONS.arrow}</a>
@@ -396,8 +396,8 @@ const pages = [
             <div class="metric-label">Apps run right on your device—no cloud required</div>
           </div>
           <div class="metric-item">
-            <div class="metric-value">No Subscriptions</div>
-            <div class="metric-label">Simple tools you can download and keep</div>
+            <div class="metric-value">Privacy-First</div>
+            <div class="metric-label">No accounts or unnecessary cloud uploads</div>
           </div>
           <div class="metric-item">
             <div class="metric-value">Real Shipped Apps</div>
@@ -1014,7 +1014,7 @@ const pages = [
         <div class="eyebrow"><span class="dot"></span> Audio Suite</div>
         <h1>Offline Audio Production &amp; <span class="text-gradient">Mastering Suite</span></h1>
         <p class="hero-lead">
-          Studio-grade recording, mixing, 64-bit mastering, and analog-modeled VST3 plug-ins built for independent creators—100% local processing with zero subscriptions or cloud lock-in.
+          Studio-grade recording, mixing, 64-bit mastering, and analog-modeled VST3 plug-ins built for creators—100% local processing with zero cloud lock-in.
         </p>
         <div class="btn-group hero-actions">
           <a class="btn btn-primary btn-lg" href="./hgtech-audio-daw/">Explore Audio DAW ${ICONS.arrow}</a>
@@ -1044,7 +1044,7 @@ const pages = [
             </div>
             <div class="card-num">02. STUDIO MASTERING CONSOLE</div>
             <h3>Mastering wPy</h3>
-            <p>A 5-stage offline 64-bit DSP mastering console engineered for desktop, web, VST3, REAPER, and Android—with zero subscriptions.</p>
+            <p>A 5-stage offline 64-bit DSP mastering console built for desktop, web, VST3, REAPER, and Android—100% local processing.</p>
             <div class="card-footer">
               <a class="btn btn-primary btn-sm" href="./mastering-wpy/">Explore Mastering wPy ${ICONS.arrow}</a>
               <a class="btn btn-secondary btn-sm" href="https://github.com/HEXCODE89/mastering-wpy" target="_blank" rel="noopener noreferrer">GitHub ${ICONS.external}</a>
@@ -1058,7 +1058,7 @@ const pages = [
       <div class="container">
         <div class="section-header centered">
           <div class="eyebrow"><span class="dot"></span> Built for Independent Creators</div>
-          <h2>Zero Subscriptions. Pure Local DSP.</h2>
+          <h2>100% Offline. Pure Local DSP.</h2>
         </div>
 
         <div class="grid-3">
@@ -1116,7 +1116,7 @@ const pages = [
             <div class="eyebrow eyebrow-amber"><span class="dot"></span> Pre-Release Testing &bull; Coming Soon to Google Play</div>
             <h1>HGTECH <span class="text-gradient">Audio DAW</span></h1>
             <p class="hero-lead">
-              100% offline multi-track digital audio workstation engineered for ultra-low-latency recording, non-destructive editing, 3D hardware-styled mixing, 8-pad sampling, and built-in Mastering wPy — zero subscriptions, zero cloud uploads, and zero bloat.
+              100% offline multi-track digital audio workstation built for low-latency recording, non-destructive editing, 3D hardware-styled mixing, 8-pad sampling, and built-in Mastering wPy — zero cloud uploads and zero bloat.
             </p>
             <div class="btn-group hero-actions">
               <a class="btn btn-primary btn-lg" href="#daw-gallery">View Studio Screenshots ${ICONS.arrow}</a>
@@ -1173,7 +1173,7 @@ const pages = [
           <article class="card" style="border-color:rgba(245,158,11,0.3);background:linear-gradient(155deg,rgba(245,158,11,0.08),rgba(15,22,36,0.85));">
             <div class="card-num" style="color:#fbbf24;">GOOGLE PLAY LAUNCH</div>
             <h3>Pre-Release Testing Underway</h3>
-            <p>Launching soon on Google Play for Android phones, tablets, and Chromebooks—powered by the same 100% offline-first studio engine built for desktop. Zero subscriptions, zero cloud uploads, and zero data collection.</p>
+            <p>Launching soon on Google Play for Android phones, tablets, and Chromebooks—powered by the same 100% offline-first studio engine built for desktop. Zero cloud uploads and zero data collection.</p>
             <div class="card-footer">
               <a class="btn btn-secondary btn-sm" href="mailto:hgtech.information@gmail.com?subject=HGTECH%20Audio%20DAW%20Beta%20Inquiry">Contact for Updates</a>
             </div>
@@ -1246,7 +1246,7 @@ const pages = [
             <div class="eyebrow"><span class="dot"></span> 5-Stage Offline 64-Bit Studio Mastering Console</div>
             <h1>Mastering <span class="text-gradient">wPy</span></h1>
             <p class="hero-lead">
-              Engineered with 64-bit DSP for Desktop (Windows / macOS), Web Console, Native VST3 / Standalone, REAPER ReaPack, and Android — 100% offline with zero subscriptions, zero cloud uploads, and zero data collection.
+              Built with 64-bit DSP for Desktop (Windows / macOS), Web Console, Native VST3 / Standalone, REAPER ReaPack, and Android — 100% offline with zero cloud uploads and zero data collection.
             </p>
             <div class="btn-group hero-actions">
               <a class="btn btn-primary btn-lg" href="https://github.com/HEXCODE89/mastering-wpy" target="_blank" rel="noopener noreferrer">${ICONS.github} GitHub Suite ${ICONS.external}</a>
@@ -1326,7 +1326,7 @@ const pages = [
           <article class="card">
             <div class="card-num">ECOSYSTEM &amp; PRIVACY</div>
             <h3>Multi-Platform &amp; 100% Offline</h3>
-            <p>Desktop (Windows / macOS), Web Console, Native JUCE 8 VST3 / Standalone, REAPER ReaPack, and Android — zero subscriptions, zero cloud uploads, zero data collection.</p>
+            <p>Desktop (Windows / macOS), Web Console, Native JUCE 8 VST3 / Standalone, REAPER ReaPack, and Android — 100% offline, zero cloud uploads, and zero data collection.</p>
           </article>
         </div>
       </div>
