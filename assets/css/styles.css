@@ -670,12 +670,12 @@ dialog.mobile-nav-dialog::backdrop {
 }
 
 @media (max-width: 960px) {
-  .nav-desktop,
-  .header-cta-desktop {
+  .site-header .nav-desktop,
+  .site-header .btn.header-cta-desktop {
     display: none;
   }
 
-  .mobile-menu-btn {
+  .site-header .mobile-menu-btn {
     display: inline-flex;
   }
 }
