@@ -28,6 +28,7 @@ const IMG_DIMS = {
   'ce2b-2.png': [1280, 696],
   'roblox-upstream.png': [500, 156],
   'vinyl-cats.png': [1024, 576],
+  'gu-calc.png': [1024, 576],
 };
 
 function prefixFor(relPath) {
@@ -129,6 +130,12 @@ function renderPage({
                 <a class="dropdown-link" href="${p}ndt/radref-rt/">
                   <span class="dropdown-title">RadRef RT</span>
                   <span class="dropdown-desc">Reference Only — 16-bit DICONDE, NDT schools &amp; training</span>
+                </a>
+              </li>
+              <li>
+                <a class="dropdown-link" href="${p}ndt/cr-darkroom/">
+                  <span class="dropdown-title">CR Darkroom</span>
+                  <span class="dropdown-desc">Coming Soon to Microsoft Store (Windows)</span>
                 </a>
               </li>
               <li>
@@ -244,6 +251,7 @@ function renderPage({
         <ul class="mobile-nav-links">
           <li><a href="${p}ndt/">NDT Suite Overview</a></li>
           <li><a href="${p}ndt/radref-rt/">RadRef RT</a></li>
+          <li><a href="${p}ndt/cr-darkroom/">CR Darkroom</a></li>
           <li><a href="${p}ndt/gu-calculator-geometric-unsharpness-rtcr/">GU Calculator (RT/CR)</a></li>
         </ul>
       </div>
@@ -289,6 +297,7 @@ ${body}
           <ul class="footer-links">
             <li><a href="${p}ndt/">NDT Overview</a></li>
             <li><a href="${p}ndt/radref-rt/">RadRef RT</a></li>
+            <li><a href="${p}ndt/cr-darkroom/">CR Darkroom</a></li>
             <li><a href="${p}ndt/gu-calculator-geometric-unsharpness-rtcr/">GU Calculator (RT/CR)</a></li>
             <li><a href="https://apps.microsoft.com/detail/9P038KK9TCRC" target="_blank" rel="noopener noreferrer">Microsoft Store</a></li>
           </ul>
@@ -597,6 +606,7 @@ const pages = [
         </p>
         <div class="btn-group hero-actions">
           <a class="btn btn-primary btn-lg" href="./radref-rt/">Explore RadRef RT ${ICONS.arrow}</a>
+          <a class="btn btn-secondary btn-lg" href="./cr-darkroom/">CR Darkroom (Coming Soon)</a>
           <a class="btn btn-secondary btn-lg" href="./gu-calculator-geometric-unsharpness-rtcr/">Open GU Calculator</a>
         </div>
       </div>
@@ -604,7 +614,7 @@ const pages = [
 
     <section class="section">
       <div class="container">
-        <div class="grid-2">
+        <div class="grid-3">
           <article class="card card-interactive">
             <div class="card-media">
               ${imgTag('../', 'radref-ui.png', 'RadRef RT 16-bit DICONDE radiographic inspection and educational workstation', { priority: true, lazy: false })}
@@ -612,19 +622,33 @@ const pages = [
             <div class="pill-row">
               <span class="pill pill-cyan">Reference Only</span>
               <span class="pill pill-emerald">NDT Schools &amp; Training</span>
-              <span class="pill">Microsoft Store (Windows)</span>
-              <span class="pill pill-amber">Google Play Coming Soon</span>
+              <span class="pill">Microsoft Store</span>
             </div>
             <h3>RadRef RT / CR Workstation</h3>
-            <p><strong>Reference Only</strong> — Built as a hands-on learning and reference workstation for NDT schools, instructors, and field technicians. Features 16-bit DICONDE/film loading, CR window/level &amp; LUT controls, zero-export encrypted volatile RAM, 3-pass indication detection, governing code reference checks (ASME Sec. V/VIII, API 1104, AWS D1.1, ASTM E155/E1742, ISO 10675-1), and printable circled PDF reports.</p>
+            <p><strong>Reference Only</strong> — Hands-on learning and reference workstation for NDT schools, instructors, and technicians featuring 16-bit DICONDE/film loading, CR window/level controls, zero-export volatile RAM, code reference checks, and printable PDF reports.</p>
             <div class="card-footer">
               <a class="btn btn-primary btn-sm" href="./radref-rt/">Explore RadRef RT ${ICONS.arrow}</a>
-              <a class="btn btn-secondary btn-sm" href="https://apps.microsoft.com/detail/9P038KK9TCRC" target="_blank" rel="noopener noreferrer">Windows Download ${ICONS.external}</a>
+              <a class="btn btn-secondary btn-sm" href="https://apps.microsoft.com/detail/9P038KK9TCRC" target="_blank" rel="noopener noreferrer">Microsoft Store ${ICONS.external}</a>
             </div>
           </article>
 
           <article class="card card-interactive">
-            <div class="card-icon">${ICONS.shield}</div>
+            <div class="card-icon">${ICONS.cpu}</div>
+            <div class="pill-row">
+              <span class="pill pill-amber">Coming Soon</span>
+              <span class="pill pill-cyan">Windows / Microsoft Store</span>
+            </div>
+            <h3>CR Darkroom</h3>
+            <p>A dedicated Computed Radiography (CR) darkroom app for Windows—built for distraction-free offline radiograph review, clean contrast and brightness adjustments, and practical everyday CR study and reference.</p>
+            <div class="card-footer">
+              <a class="btn btn-primary btn-sm" href="./cr-darkroom/">Explore CR Darkroom ${ICONS.arrow}</a>
+            </div>
+          </article>
+
+          <article class="card card-interactive">
+            <div class="card-media">
+              ${imgTag('../', 'gu-calc.png', 'GU Calculator RT/CR web app at gucalculator.com showing source and distance geometry inputs and beam spread diagram', { priority: true, lazy: false })}
+            </div>
             <div class="pill-row">
               <span class="pill pill-cyan">Interactive Web Tool</span>
               <span class="pill">Zero Install</span>
@@ -831,11 +855,80 @@ const pages = [
     </section>`,
   },
 
+  // 3B. CR DARKROOM (COMING SOON — WINDOWS / MICROSOFT STORE)
+  {
+    relPath: 'ndt/cr-darkroom/index.html',
+    title: 'CR Darkroom — Coming Soon to Microsoft Store (Windows) | HG-Tech',
+    description: 'CR Darkroom — A clean, offline Computed Radiography (CR) darkroom app coming soon to Windows on the Microsoft Store.',
+    activeNav: 'ndt',
+    body: `
+    <section class="hero bg-grid">
+      <div class="container hero-inner hero-centered">
+        <nav class="breadcrumbs" style="justify-content:center;" aria-label="Breadcrumb">
+          <a href="../../">Home</a> <span>/</span> <a href="../">NDT</a> <span>/</span> <span aria-current="page">CR Darkroom</span>
+        </nav>
+        <div class="eyebrow eyebrow-amber"><span class="dot"></span> Coming Soon to Microsoft Store (Windows)</div>
+        <h1>CR <span class="text-gradient">Darkroom</span></h1>
+        <p class="hero-lead">
+          A focused, offline Computed Radiography (CR) darkroom app for Windows—built to keep image review clean, distraction-free, and easy to use for everyday reference and study.
+        </p>
+        <div class="btn-group hero-actions">
+          <a class="btn btn-primary btn-lg" href="mailto:hgtech.information@gmail.com?subject=CR%20Darkroom%20Windows%20Launch%20Updates">Notify Me on Launch</a>
+          <a class="btn btn-secondary btn-lg" href="../radref-rt/">Also See RadRef RT</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <div class="eyebrow"><span class="dot"></span> Overview</div>
+          <h2>What to Expect in CR Darkroom</h2>
+          <p>Currently in final preparation for its upcoming Windows release on the Microsoft Store.</p>
+        </div>
+
+        <div class="grid-3">
+          <article class="card">
+            <div class="card-num">01 / PLATFORM</div>
+            <h3>Built for Windows</h3>
+            <p>Designed cleanly for Windows 10 and Windows 11 desktops and laptops, distributed through the Microsoft Store for simple, reliable installs and updates.</p>
+          </article>
+
+          <article class="card">
+            <div class="card-num">02 / DARKROOM FOCUS</div>
+            <h3>Distraction-Free CR Workspace</h3>
+            <p>A dark, low-glare interface crafted specifically around Computed Radiography image review, contrast tuning, and clear visual focus.</p>
+          </article>
+
+          <article class="card">
+            <div class="card-num">03 / LOCAL &amp; OFFLINE</div>
+            <h3>Offline-First Design</h3>
+            <p>Runs locally on your Windows machine without requiring cloud uploads or online accounts—ready whenever you need it.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-tight">
+      <div class="container">
+        <div class="cta-panel">
+          <div class="eyebrow eyebrow-amber"><span class="dot"></span> Microsoft Store Release</div>
+          <h2>Coming Soon to Windows</h2>
+          <p>Screenshots, detailed feature breakdowns, and the direct Microsoft Store download link will be posted here as soon as CR Darkroom launches.</p>
+          <div class="btn-group">
+            <a class="btn btn-primary" href="mailto:hgtech.information@gmail.com?subject=CR%20Darkroom%20Inquiry">Contact HG-Tech</a>
+            <a class="btn btn-secondary" href="../">Back to NDT Tools</a>
+          </div>
+        </div>
+      </div>
+    </section>`,
+  },
+
   // 4. GU CALCULATOR (NATIVE REBUILD — FIXES BROKEN GOOGLE SITES EMBED!)
   {
     relPath: 'ndt/gu-calculator-geometric-unsharpness-rtcr/index.html',
     title: 'GU Calculator — Geometric Unsharpness (RT/CR) | HG-Tech',
-    description: 'Interactive RT/CR geometric unsharpness (Ug) calculator with live ray-geometry diagram, in/mm conversion, ASME/ASTM/AWS/API code checks, and printable PDF report.',
+    description: 'Interactive RT/CR geometric unsharpness (Ug) calculator with in/mm conversion, ASME/ASTM/AWS/API code checks, printable PDF report, and direct link to gucalculator.com.',
     activeNav: 'ndt',
     extraScripts: ['assets/js/gu-calculator.js'],
     body: `
@@ -844,14 +937,22 @@ const pages = [
         <nav class="breadcrumbs no-print" aria-label="Breadcrumb">
           <a href="../../">Home</a> <span>/</span> <a href="../">NDT</a> <span>/</span> <span aria-current="page">GU Calculator</span>
         </nav>
-        <div class="eyebrow"><span class="dot"></span> Native RT / CR Radiographic Engineering Tool</div>
-        <h1>GU Calculator <span class="text-gradient">(RT/CR)</span></h1>
-        <p class="hero-lead">
-          Compute Geometric Unsharpness (<em>U<sub>g</sub> = F &times; OFD / SOD</em>), magnification (<em>M</em>), and minimum required source-to-object distance against governing radiographic code limits—100% locally in your browser.
-        </p>
-        <div class="btn-group hero-actions no-print" style="margin-top:1.35rem;">
-          <a class="btn btn-primary" href="https://gucalculator.com/" target="_blank" rel="noopener noreferrer">Open Official gucalculator.com ${ICONS.external}</a>
-          <a class="btn btn-secondary" href="../radref-rt/">Explore RadRef RT</a>
+        <div class="hero-split">
+          <div>
+            <div class="eyebrow"><span class="dot"></span> RT / CR Radiographic Calculator</div>
+            <h1>GU Calculator <span class="text-gradient">(RT/CR)</span></h1>
+            <p class="hero-lead">
+              Compute Geometric Unsharpness (<em>U<sub>g</sub> = F &times; OFD / SOD</em>), magnification (<em>M</em>), and minimum required source-to-object distance against governing radiographic code limits—right here or in the full app at <strong>gucalculator.com</strong>.
+            </p>
+            <div class="btn-group hero-actions no-print" style="margin-top:1.35rem;">
+              <a class="btn btn-primary" href="https://gucalculator.com/" target="_blank" rel="noopener noreferrer">Open Official gucalculator.com ${ICONS.external}</a>
+              <a class="btn btn-secondary" href="../radref-rt/">Explore RadRef RT</a>
+            </div>
+          </div>
+
+          <a class="hero-media-frame no-print" href="https://gucalculator.com/" target="_blank" rel="noopener noreferrer" aria-label="Open full GU Calculator app at gucalculator.com">
+            ${imgTag('../../', 'gu-calc.png', 'Screenshot of gucalculator.com showing Source & Distance Geometry inputs, Derived Geometry cards, and Beam Spread visualization', { priority: true, lazy: false })}
+          </a>
         </div>
       </div>
     </section>
