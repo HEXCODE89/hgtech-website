@@ -309,7 +309,7 @@ ${body}
             <img src="${p}assets/images/logo.png" alt="HG-Tech logo" width="32" height="32" loading="lazy">
             <span>HG-TECH</span>
           </a>
-          <p>Offline audio apps, simple NDT reference tools, music plug-ins, and arcade games—built with care and zero clutter.</p>
+          <p>Audio apps, NDT reference tools, music plug-ins, and arcade games—built cleanly for desktop, mobile, and the web.</p>
         </div>
 
         <div class="footer-col">
@@ -405,17 +405,17 @@ const pages = [
   // 1. HOME
   {
     relPath: 'index.html',
-    title: 'HG-Tech — Offline Audio Tools, Reference NDT Utilities & Games',
-    description: 'Practical, offline-first software across reference NDT utilities (RadRef RT, GU Calculator), audio production & mastering tools (HGTECH Audio DAW, Mastering wPy, Lowtide VST3), and arcade games.',
+    title: 'HG-Tech — Audio Tools, Reference NDT Utilities, Games & Custom Apps',
+    description: 'Practical apps and tools across reference NDT utilities (RadRef RT, CR-Darkroom, GU Calculator), audio production & mastering (HGTECH Audio DAW, Mastering wPy, Lowtide VST3), and arcade games—with offline and no-sign-in builds available.',
     activeNav: 'home',
     body: `
     <section class="hero bg-grid">
       <div class="container hero-inner">
         <div class="hero-centered">
-          <div class="eyebrow"><span class="dot"></span> Offline-First Apps &amp; Tools</div>
+          <div class="eyebrow"><span class="dot"></span> Apps, Plug-ins &amp; Custom Tools</div>
           <h1>Good Ideas Into <span class="text-gradient">Useful Software</span></h1>
           <p class="hero-lead">
-            Practical, offline-first apps built without accounts or extra clutter—including music and mastering software, NDT study and reference tools, audio plug-ins, and arcade games.
+            Practical software built cleanly for desktop, mobile, and the web—including music and mastering apps, NDT study and reference tools, audio plug-ins, and arcade games. Need a tool that runs 100% offline or doesn't require sign-in? We can build it that way.
           </p>
           <div class="btn-group hero-actions">
             <a class="btn btn-primary btn-lg" href="#flagship">Explore Projects ${ICONS.arrow}</a>
@@ -425,12 +425,12 @@ const pages = [
 
         <div class="metrics-strip" aria-label="HG-Tech core approach">
           <div class="metric-item">
-            <div class="metric-value">100% Offline</div>
-            <div class="metric-label">Apps run right on your device—no cloud required</div>
+            <div class="metric-value">Offline-Capable</div>
+            <div class="metric-label">We can build tools that run 100% offline when needed</div>
           </div>
           <div class="metric-item">
-            <div class="metric-value">Privacy-First</div>
-            <div class="metric-label">No accounts or unnecessary cloud uploads</div>
+            <div class="metric-value">Flexible Sign-In</div>
+            <div class="metric-label">Build with user accounts—or zero sign-in required</div>
           </div>
           <div class="metric-item">
             <div class="metric-value">Real Shipped Apps</div>
@@ -449,7 +449,7 @@ const pages = [
         <div class="section-header">
           <div class="eyebrow"><span class="dot"></span> Featured Projects</div>
           <h2>Real Apps You Can Try Today</h2>
-          <p>Every app here is built with a focus on clean design, offline reliability, and real everyday usefulness.</p>
+          <p>Every app here is built with a focus on clean design, reliability, and real everyday usefulness.</p>
         </div>
 
         <div class="grid-2">
@@ -495,7 +495,7 @@ const pages = [
         <div class="section-header centered">
           <div class="eyebrow"><span class="dot"></span> Categories</div>
           <h2>Apps, Tools &amp; Games</h2>
-          <p>Four focused areas—kept simple, offline where possible, and easy to pick up and use.</p>
+          <p>Four focused areas—kept clean, practical, and easy to pick up and use.</p>
         </div>
 
         <div class="grid-4">
