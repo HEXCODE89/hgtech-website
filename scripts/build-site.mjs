@@ -107,7 +107,12 @@ function renderPage({
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="${p}assets/css/styles.css">
+  <link rel="stylesheet" href="${p}assets/css/styles.css">${
+  relPath !== '404.html'
+    ? `
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7870648914551113" crossorigin="anonymous"></script>`
+    : ''
+}
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -2079,7 +2084,8 @@ const pages = [
               <li><a href="#sec-5">5. Platform Billing</a></li>
               <li><a href="#sec-6">6. Children's Privacy</a></li>
               <li><a href="#sec-7">7. Data Retention &amp; Control</a></li>
-              <li><a href="#sec-8">8. Updates &amp; Contact</a></li>
+              <li><a href="#sec-8">8. Website Advertising (AdSense)</a></li>
+              <li><a href="#sec-9">9. Updates &amp; Contact</a></li>
             </ol>
           </aside>
 
@@ -2125,7 +2131,13 @@ const pages = [
             </section>
 
             <section id="sec-8" class="doc-section">
-              <h2>8. Policy Updates &amp; Contact</h2>
+              <h2>8. Website Advertising &amp; Cookies (Google AdSense)</h2>
+              <p>Pages on <strong>hgtech.info</strong> may display advertisements served by Google AdSense. Third-party vendors, including Google, use cookies to serve ads based on a visitor's prior visits to this website or other websites. Google's use of advertising cookies enables it and its partners to serve ads to visitors based on their visit to this site and/or other sites on the Internet.</p>
+              <p>Visitors may opt out of personalized advertising at any time by visiting <a href="https://adssettings.google.com/" target="_blank" rel="noopener noreferrer" style="color:var(--accent-bright);text-decoration:underline;">Google Ads Settings</a>, or review how Google manages data in ads at <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener noreferrer" style="color:var(--accent-bright);text-decoration:underline;">Google Advertising Policies</a>.</p>
+            </section>
+
+            <section id="sec-9" class="doc-section">
+              <h2>9. Policy Updates &amp; Contact</h2>
               <p>We may update this Master Privacy Policy as new HG-Tech apps or features are released; the updated effective date will appear at the top of this page. For privacy inquiries, data requests, or compliance documentation, contact HG-Tech at <a href="mailto:hgtech.information@gmail.com" style="color:var(--accent-bright);text-decoration:underline;">hgtech.information@gmail.com</a> or visit <a href="https://www.hgtech.info/" style="color:var(--accent-bright);text-decoration:underline;">https://www.hgtech.info/</a>.</p>
             </section>
           </div>
