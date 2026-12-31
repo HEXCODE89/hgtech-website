@@ -32,6 +32,7 @@ const IMG_DIMS = {
   'cr-darkroom-hero.png': [1920, 1080],
   'cr-darkroom-features.png': [1920, 1080],
   'cr-darkroom-cover.png': [1200, 1600],
+  'radcert-rt.png': [1280, 720],
 };
 
 function prefixFor(relPath) {
@@ -156,6 +157,12 @@ function renderPage({
                   <span class="dropdown-desc">Interactive geometric unsharpness &amp; code check</span>
                 </a>
               </li>
+              <li>
+                <a class="dropdown-link" href="${p}ndt/radcert-rt/">
+                  <span class="dropdown-title">RadCert RT</span>
+                  <span class="dropdown-desc">ASNT SNT-TC-1A Level I–III exam prep &amp; flashcards</span>
+                </a>
+              </li>
             </ul>
           </li>
           <li class="nav-item">
@@ -265,6 +272,7 @@ function renderPage({
           <li><a href="${p}ndt/radref-rt/">RadRef RT</a></li>
           <li><a href="${p}ndt/cr-darkroom/">CR Darkroom</a></li>
           <li><a href="${p}ndt/gu-calculator-geometric-unsharpness-rtcr/">GU Calculator (RT/CR)</a></li>
+          <li><a href="${p}ndt/radcert-rt/">RadCert RT (Exam Prep)</a></li>
         </ul>
       </div>
       <div>
@@ -319,6 +327,7 @@ ${body}
             <li><a href="${p}ndt/radref-rt/">RadRef RT</a></li>
             <li><a href="${p}ndt/cr-darkroom/">CR Darkroom</a></li>
             <li><a href="${p}ndt/gu-calculator-geometric-unsharpness-rtcr/">GU Calculator (RT/CR)</a></li>
+            <li><a href="${p}ndt/radcert-rt/">RadCert RT (Exam Prep)</a></li>
             <li><a href="https://apps.microsoft.com/detail/9P038KK9TCRC" target="_blank" rel="noopener noreferrer">Microsoft Store</a></li>
           </ul>
         </div>
@@ -406,7 +415,7 @@ const pages = [
   {
     relPath: 'index.html',
     title: 'HG-Tech — Audio Tools, Reference NDT Utilities, Games & Custom Apps',
-    description: 'Practical apps and tools across reference NDT utilities (RadRef RT, CR-Darkroom, GU Calculator), audio production & mastering (HGTECH Audio DAW, Mastering wPy, Lowtide VST3), and arcade games—with offline and no-sign-in builds available.',
+    description: 'Practical apps and tools across reference NDT utilities (RadRef RT, CR-Darkroom, GU Calculator, RadCert RT), audio production & mastering (HGTECH Audio DAW, Mastering wPy, Lowtide VST3), and arcade games—with offline and no-sign-in builds available.',
     activeNav: 'home',
     body: `
     <section class="hero bg-grid">
@@ -630,6 +639,7 @@ const pages = [
         </p>
         <div class="btn-group hero-actions">
           <a class="btn btn-primary btn-lg" href="./radref-rt/">Explore RadRef RT ${ICONS.arrow}</a>
+          <a class="btn btn-secondary btn-lg" href="./radcert-rt/">Open RadCert RT Prep</a>
           <a class="btn btn-secondary btn-lg" href="./cr-darkroom/">CR Darkroom (Coming Soon)</a>
           <a class="btn btn-secondary btn-lg" href="./gu-calculator-geometric-unsharpness-rtcr/">Open GU Calculator</a>
         </div>
@@ -638,7 +648,7 @@ const pages = [
 
     <section class="section">
       <div class="container">
-        <div class="grid-3">
+        <div class="grid-2">
           <article class="card card-interactive">
             <div class="card-media">
               ${imgTag('../', 'radref-ui.png', 'RadRef RT 16-bit DICONDE radiographic inspection and educational workstation', { priority: true, lazy: false })}
@@ -691,6 +701,28 @@ const pages = [
               <a class="btn btn-secondary btn-sm" href="https://gucalculator.com/" target="_blank" rel="noopener noreferrer">Visit gucalculator.com ${ICONS.external}</a>
             </div>
           </article>
+
+          <article class="card card-interactive">
+            <div class="card-media">
+              ${imgTag('../', 'radcert-rt.png', 'RadCert RT ASNT SNT-TC-1A Radiographic Testing Level I, II, and III study app dashboard', { priority: true, lazy: false })}
+            </div>
+            <div class="pill-row">
+              <span class="pill pill-cyan">Interactive Study App</span>
+              <span class="pill pill-emerald">ASNT SNT-TC-1A</span>
+              <span class="pill">Zero Install</span>
+            </div>
+            <h3>RadCert RT — NDT Radiographic Prep</h3>
+            <p>Full-featured ASNT SNT-TC-1A Radiographic Testing (RT) certification study suite with 233 Level I, II, and III questions, interactive flashcards, timed &amp; tutor practice exams, shareable pass/fail scorecards, interactive H&amp;D curves, and field formula calculators.</p>
+            <ul class="feature-list" style="margin-top:1.15rem;">
+              <li><strong>233 Curated Questions:</strong> Level I (45), Level II ASNT Book A (143), and Level III (45).</li>
+              <li><strong>Shareable Quiz Scorecards:</strong> Share any passed or failed result via native share, text summary, or PNG card.</li>
+              <li><strong>Offline-Ready Reference Tools:</strong> Interactive Figures 1 &amp; 2 H&amp;D curves plus Ug, Inverse Square, Isotope Decay, and HVL calculators.</li>
+            </ul>
+            <div class="card-footer">
+              <a class="btn btn-primary btn-sm" href="./radcert-rt/">Open RadCert RT ${ICONS.arrow}</a>
+              <a class="btn btn-secondary btn-sm" href="./radcert-rt/app/" target="_blank" rel="noopener noreferrer">Fullscreen App ${ICONS.external}</a>
+            </div>
+          </article>
         </div>
       </div>
     </section>
@@ -702,6 +734,7 @@ const pages = [
           <p>Built around real-world aerospace, defense, pipeline, and structural inspection specifications.</p>
         </div>
         <div class="pill-row" style="justify-content:center;">
+          <span class="pill pill-cyan">ASNT SNT-TC-1A</span>
           <span class="pill pill-cyan">Nadcap AC7114</span>
           <span class="pill pill-cyan">NAS 410</span>
           <span class="pill">ASME Sec. V / VIII</span>
@@ -1019,7 +1052,96 @@ const pages = [
     </section>`,
   },
 
-  // 4. GU CALCULATOR (NATIVE REBUILD — FIXES BROKEN GOOGLE SITES EMBED!)
+  // 4. RADCERT RT — ASNT SNT-TC-1A RADIOGRAPHIC PREP
+  {
+    relPath: 'ndt/radcert-rt/index.html',
+    title: 'RadCert RT — ASNT SNT-TC-1A Radiographic Testing Prep | HG-Tech',
+    description: 'Interactive ASNT SNT-TC-1A Radiographic Testing (RT) certification study app with 233 Level I, II, and III flashcards, timed practice exams, shareable pass/fail scorecards, H&D curves, and RT formula calculators.',
+    activeNav: 'ndt',
+    body: `
+    <section class="hero bg-grid" style="padding-block:clamp(2.5rem,5vw,4rem);">
+      <div class="container hero-inner">
+        <nav class="breadcrumbs no-print" aria-label="Breadcrumb">
+          <a href="../../">Home</a> <span>/</span> <a href="../">NDT</a> <span>/</span> <span aria-current="page">RadCert RT</span>
+        </nav>
+        <div class="hero-split">
+          <div>
+            <div class="eyebrow"><span class="dot"></span> ASNT SNT-TC-1A Certification Prep</div>
+            <h1>RadCert RT — <span class="text-gradient">NDT Radiographic Prep</span></h1>
+            <p class="hero-lead">
+              Study for ASNT SNT-TC-1A Radiographic Testing Level I, II, and III certification with 233 questions, spaced-review flashcards, timed exams, shareable pass/fail results, digitized H&amp;D curves, and live RT calculators—100% browser-based with local progress storage.
+            </p>
+            <div class="btn-group hero-actions no-print" style="margin-top:1.35rem;">
+              <a class="btn btn-primary" href="#radcert-app">Launch Study App Below ${ICONS.arrow}</a>
+              <a class="btn btn-secondary" href="./app/" target="_blank" rel="noopener noreferrer">Open Fullscreen App ${ICONS.external}</a>
+              <a class="btn btn-secondary" href="../">Back to NDT Suite</a>
+            </div>
+          </div>
+
+          <a class="hero-media-frame no-print" href="./app/" target="_blank" rel="noopener noreferrer" aria-label="Open RadCert RT fullscreen study app">
+            ${imgTag('../../', 'radcert-rt.png', 'RadCert RT dashboard showing Level II Radiographic Testing readiness metrics and topic mastery breakdown', { priority: true, lazy: false })}
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section id="radcert-app" class="section section-tight">
+      <div class="container">
+        <div class="section-header" style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:1rem;margin-bottom:1.5rem;">
+          <div>
+            <div class="eyebrow"><span class="dot"></span> Live Interactive Web App</div>
+            <h2>Interactive RadCert RT Study Suite</h2>
+            <p>All study progress, bookmarks, notes, and exam history save locally in your browser with one-click JSON export/import and shareable result cards.</p>
+          </div>
+          <a class="btn btn-secondary btn-sm" href="./app/" target="_blank" rel="noopener noreferrer">Open Fullscreen ${ICONS.external}</a>
+        </div>
+
+        <div class="embed-frame">
+          <iframe
+            src="./app/"
+            title="RadCert RT — ASNT SNT-TC-1A Radiographic Testing Prep App"
+            allow="clipboard-write; web-share"
+            loading="eager"
+          ></iframe>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-band section-tight">
+      <div class="container">
+        <div class="grid-3">
+          <article class="card">
+            <div class="pill-row">
+              <span class="pill pill-cyan">233 Questions</span>
+              <span class="pill">Levels I · II · III</span>
+            </div>
+            <h3>Complete ASNT RT Question Bank</h3>
+            <p>Covers all six radiographic testing domains: Radiation Physics &amp; Sources, X-Ray Equipment &amp; Tubes, Film/Screens &amp; Processing, Geometry/Contrast &amp; IQIs, Calculations &amp; Exposure, and Safety &amp; Evaluation.</p>
+          </article>
+
+          <article class="card">
+            <div class="pill-row">
+              <span class="pill pill-emerald">Pass &amp; Fail Sharing</span>
+              <span class="pill">PNG &amp; Text</span>
+            </div>
+            <h3>Shareable Quiz Results</h3>
+            <p>Share any completed Timed Exam or Tutor Mode result—whether passed or below the 80% ASNT benchmark—via native device share, formatted clipboard summary, or downloadable 1200&times;630 PNG scorecard.</p>
+          </article>
+
+          <article class="card">
+            <div class="pill-row">
+              <span class="pill pill-cyan">Figures 1 &amp; 2</span>
+              <span class="pill">Field Formulas</span>
+            </div>
+            <h3>H&amp;D Curves &amp; RT Calculators</h3>
+            <p>Inspect digitized ASNT Book A characteristic curves (Automatic vs. Manual processing) with a live density slider, plus built-in Geometric Unsharpness, Inverse Square Law, Isotope Decay, HVL Shielding, and in/mm converters.</p>
+          </article>
+        </div>
+      </div>
+    </section>`,
+  },
+
+  // 5. GU CALCULATOR (NATIVE REBUILD — FIXES BROKEN GOOGLE SITES EMBED!)
   {
     relPath: 'ndt/gu-calculator-geometric-unsharpness-rtcr/index.html',
     title: 'GU Calculator — Geometric Unsharpness (RT/CR) | HG-Tech',
